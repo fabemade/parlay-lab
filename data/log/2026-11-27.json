@@ -1325,7 +1325,7 @@
     "contract": "Yes \u00b7 Al Nassr",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -458
   },
   "401888240:KXSUPERLIGTOTAL-26NOV27RIZKAS-6:no": {
@@ -1437,7 +1437,8 @@
    "ev": -0.0064,
    "tier": "best",
    "name": "best_3",
-   "result": null
+   "result": "W",
+   "missed": []
   }
  ],
  "straights": [],

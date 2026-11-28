@@ -43,7 +43,7 @@
     "contract": "Yes \u00b7 Over 0.5",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1428
   },
   "401878329:KXSCOTTISHPREMTOTAL-26NOV28MOTHIB-6:no": {
@@ -316,7 +316,7 @@
     "buy": "yes"
    },
    "result": null,
-   "close_odds": -199
+   "close_odds": -183
   },
   "401920890:KXNCAAMBGAME-26NOV28SIEHALL-HALL:yes": {
    "id": "401920890:KXNCAAMBGAME-26NOV28SIEHALL-HALL:yes",
@@ -361,7 +361,7 @@
     "contract": "Yes \u00b7 Seton Hall",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1684
   },
   "401912232:KXNCAAMBGAME-26NOV28RIDARMY-ARMY:yes": {
@@ -408,7 +408,7 @@
     "buy": "yes"
    },
    "result": null,
-   "close_odds": -360
+   "close_odds": -322
   },
   "401910049:KXNBAGAME-26NOV28OKCMIL-OKC:yes": {
    "id": "401910049:KXNBAGAME-26NOV28OKCMIL-OKC:yes",
@@ -455,7 +455,7 @@
     "buy": "yes"
    },
    "result": null,
-   "close_odds": -525
+   "close_odds": -660
   },
   "401874826:KXSERIEATOTAL-26NOV28TORLAZ-1:yes": {
    "id": "401874826:KXSERIEATOTAL-26NOV28TORLAZ-1:yes",
@@ -498,7 +498,7 @@
     "contract": "Yes \u00b7 Over 0.5",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1428
   },
   "401883104:KXLALIGA2TOTAL-26NOV28EIBBUR-4:no": {
@@ -542,7 +542,7 @@
     "contract": "No \u00b7 Over 3.5",
     "buy": "no"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -340
   },
   "401892820:KXNHLGAME-26NOV28SJCOL-COL:yes": {
@@ -636,7 +636,7 @@
     "buy": "yes"
    },
    "result": null,
-   "close_odds": -458
+   "close_odds": -525
   },
   "401875531:KXEREDIVISIETOTAL-26NOV28PSVGAE-6:no": {
    "id": "401875531:KXEREDIVISIETOTAL-26NOV28PSVGAE-6:no",
@@ -769,7 +769,7 @@
     "contract": "No \u00b7 Over 5.5",
     "buy": "no"
    },
-   "result": null,
+   "result": "L",
    "close_odds": -2042
   },
   "401919736:KXNCAAMBGAME-26NOV28CHSBRAD-BRAD:yes": {
@@ -860,7 +860,7 @@
     "contract": "Yes \u00b7 Bayern Munich",
     "buy": "yes"
    },
-   "result": null,
+   "result": "L",
    "close_odds": -263
   },
   "401858540:KXNCAAFGAME-26NOV28MICHOSU-OSU:yes": {
@@ -953,7 +953,7 @@
     "buy": "yes"
    },
    "result": null,
-   "close_odds": -175
+   "close_odds": -131
   },
   "401858314:KXNCAAFGAME-26NOV28NDSYR-ND:yes": {
    "id": "401858314:KXNCAAFGAME-26NOV28NDSYR-ND:yes",
@@ -1182,7 +1182,7 @@
     "buy": "yes"
    },
    "result": null,
-   "close_odds": -1428
+   "close_odds": -1087
   },
   "401858311:KXNCAAFSPREAD-26NOV28BCMIA-MIA4:yes": {
    "id": "401858311:KXNCAAFSPREAD-26NOV28BCMIA-MIA4:yes",
@@ -1366,7 +1366,7 @@
     "buy": "yes"
    },
    "result": null,
-   "close_odds": -340
+   "close_odds": -430
   },
   "401882793:KXLALIGATOTAL-26NOV28ELCATM-6:no": {
    "id": "401882793:KXLALIGATOTAL-26NOV28ELCATM-6:no",
@@ -1410,7 +1410,7 @@
     "contract": "No \u00b7 Over 5.5",
     "buy": "no"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1428
   }
  },
@@ -1428,7 +1428,8 @@
    "ev": -0.0007,
    "tier": "lock",
    "name": "lock_2",
-   "result": null
+   "result": "W",
+   "missed": []
   },
   {
    "legs": [
