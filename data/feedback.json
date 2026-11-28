@@ -1,15 +1,15 @@
 {
  "cfb|1st half": {
-  "n": 3877,
+  "n": 3879,
   "trusted": false,
   "w_mult": 0.25,
-  "z": -1.57
+  "z": -1.56
  },
  "cfb|1st quarter": {
-  "n": 757,
+  "n": 760,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 0.38
+  "z": 0.42
  },
  "cfb|2nd half": {
   "n": 753,
@@ -18,10 +18,10 @@
   "z": 4.86
  },
  "cfb|2nd quarter": {
-  "n": 520,
+  "n": 522,
   "trusted": true,
   "w_mult": 1.0,
-  "z": -0.03
+  "z": 0.01
  },
  "cfb|3rd quarter": {
   "n": 586,
@@ -36,10 +36,10 @@
   "z": -0.59
  },
  "cfb|Game lines": {
-  "n": 1037,
+  "n": 1038,
   "trusted": true,
   "w_mult": 0.25,
-  "z": -3.58
+  "z": -3.56
  },
  "cfb|Game specials": {
   "n": 65,
@@ -84,10 +84,10 @@
   "z": 1.57
  },
  "nba|1st half": {
-  "n": 1929,
+  "n": 1932,
   "trusted": true,
   "w_mult": 1.0,
-  "z": -0.04
+  "z": -0.01
  },
  "nba|1st quarter": {
   "n": 807,
@@ -96,16 +96,16 @@
   "z": 1.24
  },
  "nba|2nd half": {
-  "n": 352,
+  "n": 366,
   "trusted": true,
   "w_mult": 1.0,
-  "z": -0.75
+  "z": -0.43
  },
  "nba|2nd quarter": {
-  "n": 799,
-  "trusted": true,
-  "w_mult": 1.0,
-  "z": -0.95
+  "n": 806,
+  "trusted": false,
+  "w_mult": 0.5,
+  "z": -1.23
  },
  "nba|3rd quarter": {
   "n": 815,
@@ -114,10 +114,10 @@
   "z": -0.93
  },
  "nba|4th quarter": {
-  "n": 542,
+  "n": 546,
   "trusted": true,
   "w_mult": 1.0,
-  "z": -0.35
+  "z": -0.27
  },
  "nba|Game lines": {
   "n": 519,
@@ -132,10 +132,10 @@
   "z": 0.08
  },
  "nba|Player props": {
-  "n": 6684,
+  "n": 6713,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 3.94
+  "z": 4.01
  },
  "nba|Team props": {
   "n": 2049,
@@ -150,40 +150,40 @@
   "z": -0.7
  },
  "nfl|1st half": {
-  "n": 3223,
+  "n": 3250,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 2.92
+  "z": 2.98
  },
  "nfl|1st quarter": {
-  "n": 1240,
+  "n": 1243,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 3.04
+  "z": 3.07
  },
  "nfl|2nd half": {
-  "n": 1863,
+  "n": 1893,
   "trusted": false,
   "w_mult": 0.125,
-  "z": -4.43
+  "z": -4.48
  },
  "nfl|2nd quarter": {
-  "n": 1327,
+  "n": 1336,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 2.82
+  "z": 2.84
  },
  "nfl|3rd quarter": {
-  "n": 1142,
+  "n": 1152,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 2.4
+  "z": 2.38
  },
  "nfl|4th quarter": {
-  "n": 1169,
+  "n": 1197,
   "trusted": false,
   "w_mult": 0.25,
-  "z": -1.68
+  "z": -1.55
  },
  "nfl|Game lines": {
   "n": 448,
@@ -198,28 +198,28 @@
   "z": -0.36
  },
  "nfl|Player props": {
-  "n": 18902,
+  "n": 18957,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 1.09
+  "z": 1.18
  },
  "nfl|Team props": {
-  "n": 1497,
+  "n": 1506,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 1.53
+  "z": 1.41
  },
  "nhl|1st period": {
-  "n": 336,
+  "n": 337,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 1.14
+  "z": 1.17
  },
  "nhl|2nd period": {
-  "n": 313,
+  "n": 315,
   "trusted": true,
   "w_mult": 1.0,
-  "z": -0.27
+  "z": -0.23
  },
  "nhl|3rd period": {
   "n": 315,
@@ -228,10 +228,10 @@
   "z": 1.43
  },
  "nhl|Game lines": {
-  "n": 441,
+  "n": 443,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 2.22
+  "z": 2.26
  },
  "nhl|Game specials": {
   "n": 198,
@@ -240,10 +240,10 @@
   "z": -0.5
  },
  "nhl|Player props": {
-  "n": 6515,
+  "n": 6573,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 0.19
+  "z": 0.16
  },
  "nhl|Team props": {
   "n": 840,
@@ -306,10 +306,10 @@
   "z": 0.84
  },
  "soccer_eng.1|1st half": {
-  "n": 182,
+  "n": 183,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 2.13
+  "z": 2.16
  },
  "soccer_eng.1|2nd half": {
   "n": 51,
@@ -360,10 +360,10 @@
   "z": 2.8
  },
  "soccer_esp.1|1st half": {
-  "n": 153,
+  "n": 155,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 2.5
+  "z": 2.56
  },
  "soccer_esp.1|Game lines": {
   "n": 226,
@@ -468,10 +468,10 @@
   "z": 0.74
  },
  "soccer_ita.1|1st half": {
-  "n": 211,
+  "n": 213,
   "trusted": false,
   "w_mult": 0.125,
-  "z": -3.31
+  "z": -3.41
  },
  "soccer_ita.1|2nd half": {
   "n": 21,
@@ -492,10 +492,10 @@
   "z": -2.61
  },
  "soccer_ita.1|Team props": {
-  "n": 160,
+  "n": 163,
   "trusted": false,
   "w_mult": 0.125,
-  "z": -2.65
+  "z": -2.71
  },
  "soccer_ita.2|Game lines": {
   "n": 80,
@@ -516,10 +516,10 @@
   "z": -0.11
  },
  "soccer_mex.1|1st half": {
-  "n": 234,
+  "n": 236,
   "trusted": true,
   "w_mult": 1.0,
-  "z": -0.39
+  "z": -0.67
  },
  "soccer_mex.1|2nd half": {
   "n": 89,
@@ -552,22 +552,22 @@
   "z": -0.4
  },
  "soccer_ned.1|Game lines": {
-  "n": 169,
+  "n": 171,
   "trusted": true,
   "w_mult": 1.0,
-  "z": -0.91
+  "z": -0.85
  },
  "soccer_por.1|1st half": {
-  "n": 18,
+  "n": 20,
   "trusted": false,
   "w_mult": 0.5,
-  "z": 1.96
+  "z": 2.05
  },
  "soccer_por.1|Game lines": {
-  "n": 74,
+  "n": 75,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 1.54
+  "z": 1.59
  },
  "soccer_sco.1|1st half": {
   "n": 40,
@@ -576,16 +576,16 @@
   "z": -0.9
  },
  "soccer_sco.1|Game lines": {
-  "n": 141,
+  "n": 143,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 1.94
+  "z": 2.0
  },
  "soccer_tur.1|Game lines": {
-  "n": 56,
+  "n": 58,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 2.6
+  "z": 2.67
  },
  "soccer_uefa.champions|1st half": {
   "n": 101,
@@ -672,10 +672,10 @@
   "z": 0.71
  },
  "soccer_usa.1|1st half": {
-  "n": 301,
+  "n": 307,
   "trusted": true,
   "w_mult": 1.0,
-  "z": 1.82
+  "z": 1.68
  },
  "soccer_usa.1|Game lines": {
   "n": 357,

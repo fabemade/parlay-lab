@@ -87,7 +87,7 @@
     "contract": "No \u00b7 Over 5.5",
     "buy": "no"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1428
   },
   "401910046:KXNBATOTAL-26NOV28ORLWAS-192:yes": {
@@ -133,7 +133,7 @@
     "buy": "yes"
    },
    "result": null,
-   "close_odds": -2042
+   "close_odds": -2580
   },
   "401860926:KXNCAAFGAME-26NOV28BSUCSU-BSU:yes": {
    "id": "401860926:KXNCAAFGAME-26NOV28BSUCSU-BSU:yes",
@@ -268,7 +268,7 @@
     "contract": "Yes \u00b7 Eindhoven",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -458
   },
   "401892813:KXNHLGAME-26NOV28WPGNJ-NJ:yes": {
@@ -590,7 +590,7 @@
     "buy": "yes"
    },
    "result": null,
-   "close_odds": -239
+   "close_odds": -218
   },
   "401910050:KXNBAGAME-26NOV28PHIHOU-HOU:yes": {
    "id": "401910050:KXNBAGAME-26NOV28PHIHOU-HOU:yes",
@@ -680,7 +680,7 @@
     "contract": "No \u00b7 Over 5.5",
     "buy": "no"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -381
   },
   "401882789:KXLALIGAGAME-26NOV28RMAALA-RMA:yes": {
@@ -815,7 +815,7 @@
     "contract": "Yes \u00b7 Bradley",
     "buy": "yes"
    },
-   "result": null,
+   "result": "L",
    "close_odds": -1428
   },
   "401884722:KXBUNDESLIGAGAME-26NOV28HSVBMU-BMU:yes": {
@@ -907,7 +907,7 @@
     "contract": "Yes \u00b7 Ohio St.",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -381
   },
   "401878933:KXBELGIANPLGAME-26NOV28RCHBEV-RCH:yes": {
@@ -998,7 +998,7 @@
     "contract": "Yes \u00b7 Notre Dame",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -2580
   },
   "401899522:KXSERIEBTOTAL-26NOV28PALBEN-6:no": {
@@ -1042,7 +1042,7 @@
     "contract": "No \u00b7 Over 5.5",
     "buy": "no"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1428
   },
   "401920077:KXNCAAMBGAME-26NOV28MRSTGMU-GMU:yes": {
@@ -1088,7 +1088,7 @@
     "contract": "Yes \u00b7 George Mason",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -2580
   },
   "401917550:KXNCAAMBGAME-26NOV28UTUSCU-SCU:yes": {
@@ -1135,7 +1135,7 @@
     "buy": "yes"
    },
    "result": null,
-   "close_odds": -1684
+   "close_odds": -2042
   },
   "401921186:KXNCAAMBGAME-26NOV28BUCKPENN-PENN:yes": {
    "id": "401921186:KXNCAAMBGAME-26NOV28BUCKPENN-PENN:yes",
@@ -1229,7 +1229,7 @@
     "contract": "Yes \u00b7 Miami (FL) wins by over 3.5 points",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1428
   },
   "401858538:KXNCAAFGAME-26NOV28PURIND-IND:yes": {
@@ -1445,7 +1445,8 @@
    "ev": -0.0042,
    "tier": "lock",
    "name": "lock_3",
-   "result": null
+   "result": "W",
+   "missed": []
   },
   {
    "legs": [
