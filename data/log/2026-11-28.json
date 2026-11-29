@@ -454,7 +454,7 @@
     "contract": "Yes \u00b7 Oklahoma City",
     "buy": "yes"
    },
-   "result": null,
+   "result": "L",
    "close_odds": -660
   },
   "401874826:KXSERIEATOTAL-26NOV28TORLAZ-1:yes": {
@@ -589,7 +589,7 @@
     "contract": "Yes \u00b7 Colorado",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -218
   },
   "401910050:KXNBAGAME-26NOV28PHIHOU-HOU:yes": {
@@ -635,7 +635,7 @@
     "contract": "Yes \u00b7 Houston",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -525
   },
   "401875531:KXEREDIVISIETOTAL-26NOV28PSVGAE-6:no": {
@@ -1275,7 +1275,7 @@
     "contract": "Yes \u00b7 Indiana",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -2042
   },
   "401885042:KXBUNDESLIGA2GAME-26NOV29FCMCOT-FCM:yes": {
@@ -1321,7 +1321,7 @@
     "buy": "yes"
    },
    "result": null,
-   "close_odds": -175
+   "close_odds": -263
   },
   "401874977:KXSERIEAGAME-26NOV28INTGEN-INT:yes": {
    "id": "401874977:KXSERIEAGAME-26NOV28INTGEN-INT:yes",
