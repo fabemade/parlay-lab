@@ -1,0 +1,1240 @@
+{
+ "date": "2026-11-29",
+ "locked_at": "2026-11-29T15:00-05:00",
+ "legs": {
+  "401841330:KXBRASILEIROTOTAL-26NOV29MIRCAP-1:yes": {
+   "id": "401841330:KXBRASILEIROTOTAL-26NOV29MIRCAP-1:yes",
+   "sport": "soccer_bra.1",
+   "game_id": "401841330",
+   "short": "CAP @ MIR",
+   "game": "Athletico Paranaense at Mirassol",
+   "start": "2026-11-29T21:30Z",
+   "market": "total",
+   "side": "over",
+   "line": 0.5,
+   "selection": "Over 0.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -1428,
+   "p": 0.9322,
+   "p_model": 0.9165,
+   "p_market": 0.9208,
+   "p_breakeven": 0.9346,
+   "edge": -0.0024,
+   "ev": -0.0026,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "CAP: 1.78 scored / 1.61 allowed per game this season; last 10: 1.8 / 1.9",
+    "MIR: 1.11 scored / 1.32 allowed per game this season; last 10: 1.0 / 0.9"
+   ],
+   "home": {
+    "name": "Mirassol",
+    "abbr": "MIR"
+   },
+   "away": {
+    "name": "Athletico-PR",
+    "abbr": "CAP"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxbrasileirototal/brasileiro-total/kxbrasileirototal-26nov29mircap",
+    "price": 93,
+    "ticker": "KXBRASILEIROTOTAL-26NOV29MIRCAP-1",
+    "contract": "Yes \u00b7 Over 0.5",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -1428
+  },
+  "401910059:KXNBATOTAL-26NOV29LACGSW-244:no": {
+   "id": "401910059:KXNBATOTAL-26NOV29LACGSW-244:no",
+   "sport": "nba",
+   "game_id": "401910059",
+   "short": "LAC @ GS",
+   "game": "LA Clippers at Golden State Warriors",
+   "start": "2026-11-30T01:30Z",
+   "market": "total",
+   "side": "under",
+   "line": 243.5,
+   "selection": "Under 243.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -1428,
+   "p": 0.9298,
+   "p_model": 0.855,
+   "p_market": 0.9208,
+   "p_breakeven": 0.9346,
+   "edge": -0.0048,
+   "ev": -0.0051,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "LAC: 109.56 scored / 116.67 allowed per game this season; last 10: 109.9 / 117.5",
+    "GS: 111.26 scored / 112.16 allowed per game this season; last 10: 105.4 / 111.4",
+    "Line moved from +216.5 to +215.5 since opening (total)"
+   ],
+   "home": {
+    "name": "Golden State Warriors",
+    "abbr": "GS"
+   },
+   "away": {
+    "name": "LA Clippers",
+    "abbr": "LAC"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnbatotal/nba-total/kxnbatotal-26nov29lacgsw",
+    "price": 93,
+    "ticker": "KXNBATOTAL-26NOV29LACGSW-244",
+    "contract": "No \u00b7 Over 243.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -1428
+  },
+  "401920965:KXNCAAMBGAME-26NOV29MOREETSU-ETSU:yes": {
+   "id": "401920965:KXNCAAMBGAME-26NOV29MOREETSU-ETSU:yes",
+   "sport": "ncaab",
+   "game_id": "401920965",
+   "short": "MORE @ ETSU",
+   "game": "Morehead State Eagles at East Tennessee State Buccaneers",
+   "start": "2026-11-29T21:00Z",
+   "market": "ml",
+   "side": "home",
+   "selection": "ETSU to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -869,
+   "p": 0.8943,
+   "p_model": 0.8304,
+   "p_market": 0.89,
+   "p_breakeven": 0.8969,
+   "edge": -0.0026,
+   "ev": -0.0029,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "ETSU ranks #329 in offense and #62 in defense of 380 (schedule-adjusted, recent games weighted more)",
+    "Last 7: 3-4, scoring 71.43 and allowing 67.43 pts/game (season: 71.43 / 67.43)",
+    "At home: 79.25 scored / 63.25 allowed per game",
+    "Record 3-4 (home 3-1)",
+    "Playing the 2nd night of a back-to-back (historically worth about -1 to -1.5 pts in the NBA; tired legs and often the backup goalie in the NHL)"
+   ],
+   "home": {
+    "name": "East Tennessee State Buccaneers",
+    "abbr": "ETSU"
+   },
+   "away": {
+    "name": "Morehead State Eagles",
+    "abbr": "MORE"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxncaambgame/men-s-college-basketball-game/kxncaambgame-26nov29moreetsu",
+    "price": 89,
+    "ticker": "KXNCAAMBGAME-26NOV29MOREETSU-ETSU",
+    "contract": "Yes \u00b7 East Tennessee St.",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -869
+  },
+  "401873091:KXNFLTOTAL-26NOV29SEASF-26:yes": {
+   "id": "401873091:KXNFLTOTAL-26NOV29SEASF-26:yes",
+   "sport": "nfl",
+   "game_id": "401873091",
+   "short": "SEA @ SF",
+   "game": "Seattle Seahawks at San Francisco 49ers",
+   "start": "2026-11-29T21:25Z",
+   "market": "total",
+   "side": "over",
+   "line": 25.5,
+   "selection": "Over 25.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -1428,
+   "p": 0.9331,
+   "p_model": 0.9376,
+   "p_market": 0.9208,
+   "p_breakeven": 0.9346,
+   "edge": -0.0015,
+   "ev": -0.0016,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "SEA: 22.3 scored / 17.5 allowed per game this season; last 10: 22.3 / 17.5",
+    "SF: 31.6 scored / 20.6 allowed per game this season; last 10: 31.6 / 20.6",
+    "Line moved from +46.5 to +40.5 since opening (total)",
+    "\u26a0 The line has moved against this side since opening (a sharp-money signal), so the model defers more to the market"
+   ],
+   "home": {
+    "name": "San Francisco 49ers",
+    "abbr": "SF"
+   },
+   "away": {
+    "name": "Seattle Seahawks",
+    "abbr": "SEA"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnfltotal/pro-football-total-points/kxnfltotal-26nov29seasf",
+    "price": 93,
+    "ticker": "KXNFLTOTAL-26NOV29SEASF-26",
+    "contract": "Yes \u00b7 Over 25.5",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -1428
+  },
+  "401936657:KXARGPREMDIVTOTAL-26NOV29BOCGLP-6:no": {
+   "id": "401936657:KXARGPREMDIVTOTAL-26NOV29BOCGLP-6:no",
+   "sport": "soccer_arg.1",
+   "game_id": "401936657",
+   "short": "GLP @ CABJ",
+   "game": "Gimnasia La Plata at Boca Juniors",
+   "start": "2026-11-29T23:30Z",
+   "market": "total",
+   "side": "under",
+   "line": 5.5,
+   "selection": "Under 5.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -2042,
+   "p": 0.9443,
+   "p_model": 0.9609,
+   "p_market": 0.9314,
+   "p_breakeven": 0.9533,
+   "edge": -0.009,
+   "ev": -0.0094,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "GLP: 1.71 scored / 1.29 allowed per game this season; last 10: 1.9 / 1.1",
+    "CABJ: 1.53 scored / 0.82 allowed per game this season; last 10: 1.9 / 0.6"
+   ],
+   "home": {
+    "name": "Boca Juniors",
+    "abbr": "CABJ"
+   },
+   "away": {
+    "name": "Gimnasia La Plata",
+    "abbr": "GLP"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxargpremdivtotal/argentina-premier-division-total/kxargpremdivtotal-26nov29bocglp",
+    "price": 95,
+    "ticker": "KXARGPREMDIVTOTAL-26NOV29BOCGLP-6",
+    "contract": "No \u00b7 Over 5.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -2042
+  },
+  "401885387:KXLIGAPORTUGALTOTAL-26NOV29FCPSPO-6:no": {
+   "id": "401885387:KXLIGAPORTUGALTOTAL-26NOV29FCPSPO-6:no",
+   "sport": "soccer_por.1",
+   "game_id": "401885387",
+   "short": "SCP @ FCP",
+   "game": "Sporting CP at FC Porto",
+   "start": "2026-11-29T20:30Z",
+   "market": "total",
+   "side": "under",
+   "line": 5.5,
+   "selection": "Under 5.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -2042,
+   "p": 0.9507,
+   "p_model": 0.9425,
+   "p_market": 0.9406,
+   "p_breakeven": 0.9533,
+   "edge": -0.0026,
+   "ev": -0.0027,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "SCP: 2.18 scored / 1.0 allowed per game this season; last 10: 2.2 / 0.9",
+    "FCP: 2.45 scored / 0.45 allowed per game this season; last 10: 2.5 / 0.5"
+   ],
+   "home": {
+    "name": "FC Porto",
+    "abbr": "FCP"
+   },
+   "away": {
+    "name": "Sporting CP",
+    "abbr": "SCP"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxligaportugaltotal/point-total/kxligaportugaltotal-26nov29fcpspo",
+    "price": 95,
+    "ticker": "KXLIGAPORTUGALTOTAL-26NOV29FCPSPO-6",
+    "contract": "No \u00b7 Over 5.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -2042
+  },
+  "401925067:KXNCAAMBSPREAD-26NOV29NICHTXST-TXST7:yes": {
+   "id": "401925067:KXNCAAMBSPREAD-26NOV29NICHTXST-TXST7:yes",
+   "sport": "ncaab",
+   "game_id": "401925067",
+   "short": "NICH @ TXST",
+   "game": "Nicholls Colonels at Texas State Bobcats",
+   "start": "2026-11-29T22:00Z",
+   "market": "spread",
+   "side": "home",
+   "line": -6.5,
+   "selection": "TXST by 6.5+",
+   "group": "Game lines",
+   "market_name": "Spread",
+   "odds": -967,
+   "p": 0.8877,
+   "p_model": 0.8334,
+   "p_market": 0.8824,
+   "p_breakeven": 0.9063,
+   "edge": -0.0186,
+   "ev": -0.0205,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "TXST ranks #23 in offense and #24 in defense of 380 (schedule-adjusted, recent games weighted more)",
+    "Last 9: 9-0, scoring 88.89 and allowing 64.22 pts/game (season: 88.89 / 64.22). Current streak: W9",
+    "At home: 93.83 scored / 62.67 allowed per game",
+    "Record 9-0 (home 5-0)",
+    "Line moved from -20.5 to -19.5 since opening (spread)",
+    "\u26a0 The line has moved against this side since opening (a sharp-money signal), so the model defers more to the market"
+   ],
+   "home": {
+    "name": "Texas State Bobcats",
+    "abbr": "TXST"
+   },
+   "away": {
+    "name": "Nicholls Colonels",
+    "abbr": "NICH"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxncaambspread/men-s-college-basketball-spread/kxncaambspread-26nov29nichtxst",
+    "price": 90,
+    "ticker": "KXNCAAMBSPREAD-26NOV29NICHTXST-TXST7",
+    "contract": "Yes \u00b7 Texas St. wins by over 6.5 points",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -967
+  },
+  "401885387:KXLIGAPORTUGALTOTAL-26NOV29FCPSPO-1:yes": {
+   "id": "401885387:KXLIGAPORTUGALTOTAL-26NOV29FCPSPO-1:yes",
+   "sport": "soccer_por.1",
+   "game_id": "401885387",
+   "short": "SCP @ FCP",
+   "game": "Sporting CP at FC Porto",
+   "start": "2026-11-29T20:30Z",
+   "market": "total",
+   "side": "over",
+   "line": 0.5,
+   "selection": "Over 0.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -1428,
+   "p": 0.9323,
+   "p_model": 0.9188,
+   "p_market": 0.9208,
+   "p_breakeven": 0.9346,
+   "edge": -0.0023,
+   "ev": -0.0025,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "SCP: 2.18 scored / 1.0 allowed per game this season; last 10: 2.2 / 0.9",
+    "FCP: 2.45 scored / 0.45 allowed per game this season; last 10: 2.5 / 0.5"
+   ],
+   "home": {
+    "name": "FC Porto",
+    "abbr": "FCP"
+   },
+   "away": {
+    "name": "Sporting CP",
+    "abbr": "SCP"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxligaportugaltotal/point-total/kxligaportugaltotal-26nov29fcpspo",
+    "price": 93,
+    "ticker": "KXLIGAPORTUGALTOTAL-26NOV29FCPSPO-1",
+    "contract": "Yes \u00b7 Over 0.5",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -1428
+  },
+  "401873086:KXNFLTOTAL-26NOV29LVCLE-20:yes": {
+   "id": "401873086:KXNFLTOTAL-26NOV29LVCLE-20:yes",
+   "sport": "nfl",
+   "game_id": "401873086",
+   "short": "LV @ CLE",
+   "game": "Las Vegas Raiders at Cleveland Browns",
+   "start": "2026-11-30T01:20Z",
+   "market": "total",
+   "side": "over",
+   "line": 19.5,
+   "selection": "Over 19.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -2042,
+   "p": 0.9515,
+   "p_model": 0.9755,
+   "p_market": 0.9406,
+   "p_breakeven": 0.9533,
+   "edge": -0.0018,
+   "ev": -0.0019,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "LV: 25.0 scored / 29.73 allowed per game this season; last 10: 24.8 / 31.4",
+    "CLE: 18.8 scored / 22.0 allowed per game this season; last 10: 18.8 / 22.0",
+    "Line moved from +39.5 to +37.5 since opening (total)",
+    "\u26a0 The line has moved against this side since opening (a sharp-money signal), so the model defers more to the market"
+   ],
+   "home": {
+    "name": "Cleveland Browns",
+    "abbr": "CLE"
+   },
+   "away": {
+    "name": "Las Vegas Raiders",
+    "abbr": "LV"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnfltotal/pro-football-total-points/kxnfltotal-26nov29lvcle",
+    "price": 95,
+    "ticker": "KXNFLTOTAL-26NOV29LVCLE-20",
+    "contract": "Yes \u00b7 Over 19.5",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -2042
+  },
+  "401912215:KXNCAAMBGAME-26NOV29HAMPAMER-AMER:yes": {
+   "id": "401912215:KXNCAAMBGAME-26NOV29HAMPAMER-AMER:yes",
+   "sport": "ncaab",
+   "game_id": "401912215",
+   "short": "HAMP @ AMER",
+   "game": "Hampton Pirates at American University Eagles",
+   "start": "2026-11-29T21:00Z",
+   "market": "ml",
+   "side": "home",
+   "selection": "AMER to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -381,
+   "p": 0.7976,
+   "p_model": 0.8167,
+   "p_market": 0.7723,
+   "p_breakeven": 0.792,
+   "edge": 0.0056,
+   "ev": 0.0071,
+   "grade": "B",
+   "modeled": true,
+   "reasons": [
+    "AMER ranks #315 in offense and #138 in defense of 380 (schedule-adjusted, recent games weighted more)",
+    "Last 8: 5-3, scoring 69.25 and allowing 67.5 pts/game (season: 69.25 / 67.5)",
+    "At home: 72.4 scored / 63.0 allowed per game",
+    "Record 5-3 (home 4-1)",
+    "Playing the 2nd night of a back-to-back (historically worth about -1 to -1.5 pts in the NBA; tired legs and often the backup goalie in the NHL)",
+    "Price moved -455 \u2192 -395 since opening, money moving away from AMER"
+   ],
+   "home": {
+    "name": "American University Eagles",
+    "abbr": "AMER"
+   },
+   "away": {
+    "name": "Hampton Pirates",
+    "abbr": "HAMP"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxncaambgame/men-s-college-basketball-game/kxncaambgame-26nov29hampamer",
+    "price": 78,
+    "ticker": "KXNCAAMBGAME-26NOV29HAMPAMER-AMER",
+    "contract": "Yes \u00b7 American",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -381
+  },
+  "401873093:KXNFLTOTAL-26NOV29NELAC-19:yes": {
+   "id": "401873093:KXNFLTOTAL-26NOV29NELAC-19:yes",
+   "sport": "nfl",
+   "game_id": "401873093",
+   "short": "NE @ LAC",
+   "game": "New England Patriots at Los Angeles Chargers",
+   "start": "2026-11-29T21:05Z",
+   "market": "total",
+   "side": "over",
+   "line": 18.5,
+   "selection": "Over 18.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -2042,
+   "p": 0.9515,
+   "p_model": 0.9715,
+   "p_market": 0.9406,
+   "p_breakeven": 0.9533,
+   "edge": -0.0018,
+   "ev": -0.0019,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "NE: 22.1 scored / 24.2 allowed per game this season; last 10: 22.1 / 24.2",
+    "LAC: 16.8 scored / 26.6 allowed per game this season; last 10: 16.8 / 26.6",
+    "Line moved from +45.5 to +36.5 since opening (total)",
+    "\u26a0 The line has moved against this side since opening (a sharp-money signal), so the model defers more to the market"
+   ],
+   "home": {
+    "name": "Los Angeles Chargers",
+    "abbr": "LAC"
+   },
+   "away": {
+    "name": "New England Patriots",
+    "abbr": "NE"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnfltotal/pro-football-total-points/kxnfltotal-26nov29nelac",
+    "price": 95,
+    "ticker": "KXNFLTOTAL-26NOV29NELAC-19",
+    "contract": "Yes \u00b7 Over 18.5",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -2042
+  },
+  "401910058:KXNBASPREAD-26NOV29NOPPOR-POR2:yes": {
+   "id": "401910058:KXNBASPREAD-26NOV29NOPPOR-POR2:yes",
+   "sport": "nba",
+   "game_id": "401910058",
+   "short": "NO @ POR",
+   "game": "New Orleans Pelicans at Portland Trail Blazers",
+   "start": "2026-11-29T23:00Z",
+   "market": "spread",
+   "side": "home",
+   "line": -1.5,
+   "selection": "POR by 1.5+",
+   "group": "Game lines",
+   "market_name": "Spread",
+   "odds": -381,
+   "p": 0.7949,
+   "p_model": 0.8049,
+   "p_market": 0.7723,
+   "p_breakeven": 0.792,
+   "edge": 0.0029,
+   "ev": 0.0037,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "POR ranks #7 in offense and #10 in defense of 32 (schedule-adjusted, recent games weighted more)",
+    "Last 10: 7-3, scoring 114.4 and allowing 105.7 pts/game (season: 116.74 / 109.53). Current streak: W3",
+    "At home: 114.71 scored / 106.86 allowed per game",
+    "Record 13-6 (home 5-2)",
+    "Injuries: Chris Youngblood (G, Out), Ja Morant (G, Out), Yang Hansen (C, Out), Damian Lillard (G, Out), Vit Krejci (G, Out)",
+    "Playing the 2nd night of a back-to-back (historically worth about -1 to -1.5 pts in the NBA; tired legs and often the backup goalie in the NHL)",
+    "Line moved from -9.5 to -10.5 since opening (spread)"
+   ],
+   "home": {
+    "name": "Portland Trail Blazers",
+    "abbr": "POR"
+   },
+   "away": {
+    "name": "New Orleans Pelicans",
+    "abbr": "NO"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnbaspread/nba-spread/kxnbaspread-26nov29noppor",
+    "price": 78,
+    "ticker": "KXNBASPREAD-26NOV29NOPPOR-POR2",
+    "contract": "Yes \u00b7 Portland wins by over 1.5 points",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -381
+  },
+  "401892824:KXNHLGAME-26NOV29VANBOS-BOS:yes": {
+   "id": "401892824:KXNHLGAME-26NOV29VANBOS-BOS:yes",
+   "sport": "nhl",
+   "game_id": "401892824",
+   "short": "VAN @ BOS",
+   "game": "Vancouver Canucks at Boston Bruins",
+   "start": "2026-11-29T22:00Z",
+   "market": "ml",
+   "side": "home",
+   "selection": "BOS to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -306,
+   "p": 0.7422,
+   "p_model": 0.7158,
+   "p_market": 0.7327,
+   "p_breakeven": 0.7535,
+   "edge": -0.0113,
+   "ev": -0.015,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "BOS ranks #13 in offense and #7 in defense of 32 (schedule-adjusted, recent games weighted more)",
+    "Last 10: 5-5, scoring 3.1 and allowing 3.2 goals/game (season: 3.44 / 2.72)",
+    "At home: 3.53 scored / 2.87 allowed per game",
+    "Record 15-9-1 (home 9-6-0)",
+    "Injuries: David Pastrnak (RW, Out), James Hagens (C, Injured Reserve)",
+    "Price moved -238 \u2192 -298 since opening, money moving toward BOS"
+   ],
+   "home": {
+    "name": "Boston Bruins",
+    "abbr": "BOS"
+   },
+   "away": {
+    "name": "Vancouver Canucks",
+    "abbr": "VAN"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnhlgame/nhl-game/kxnhlgame-26nov29vanbos",
+    "price": 74,
+    "ticker": "KXNHLGAME-26NOV29VANBOS-BOS",
+    "contract": "Yes \u00b7 Boston",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -306
+  },
+  "401910058:KXNBAGAME-26NOV29NOPPOR-POR:yes": {
+   "id": "401910058:KXNBAGAME-26NOV29NOPPOR-POR:yes",
+   "sport": "nba",
+   "game_id": "401910058",
+   "short": "NO @ POR",
+   "game": "New Orleans Pelicans at Portland Trail Blazers",
+   "start": "2026-11-29T23:00Z",
+   "market": "ml",
+   "side": "home",
+   "selection": "POR to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -430,
+   "p": 0.8102,
+   "p_model": 0.8307,
+   "p_market": 0.7843,
+   "p_breakeven": 0.8112,
+   "edge": -0.001,
+   "ev": -0.0012,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "POR ranks #7 in offense and #10 in defense of 32 (schedule-adjusted, recent games weighted more)",
+    "Last 10: 7-3, scoring 114.4 and allowing 105.7 pts/game (season: 116.74 / 109.53). Current streak: W3",
+    "At home: 114.71 scored / 106.86 allowed per game",
+    "Record 13-6 (home 5-2)",
+    "Injuries: Chris Youngblood (G, Out), Ja Morant (G, Out), Yang Hansen (C, Out), Damian Lillard (G, Out), Vit Krejci (G, Out)",
+    "Playing the 2nd night of a back-to-back (historically worth about -1 to -1.5 pts in the NBA; tired legs and often the backup goalie in the NHL)",
+    "Price moved -378 \u2192 -438 since opening, money moving toward POR"
+   ],
+   "home": {
+    "name": "Portland Trail Blazers",
+    "abbr": "POR"
+   },
+   "away": {
+    "name": "New Orleans Pelicans",
+    "abbr": "NO"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnbagame/nba-game/kxnbagame-26nov29noppor",
+    "price": 80,
+    "ticker": "KXNBAGAME-26NOV29NOPPOR-POR",
+    "contract": "Yes \u00b7 Portland",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -430
+  },
+  "401928390:KXNCAAMBGAME-26NOV29GRAMUSM-USM:yes": {
+   "id": "401928390:KXNCAAMBGAME-26NOV29GRAMUSM-USM:yes",
+   "sport": "ncaab",
+   "game_id": "401928390",
+   "short": "GRAM @ USM",
+   "game": "Grambling Tigers at Southern Miss Golden Eagles",
+   "start": "2026-11-29T21:00Z",
+   "market": "ml",
+   "side": "home",
+   "selection": "USM to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -340,
+   "p": 0.7636,
+   "p_model": 0.7396,
+   "p_market": 0.7525,
+   "p_breakeven": 0.7728,
+   "edge": -0.0092,
+   "ev": -0.0119,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "USM ranks #77 in offense and #291 in defense of 380 (schedule-adjusted, recent games weighted more)",
+    "Last 8: 5-3, scoring 80.25 and allowing 78.0 pts/game (season: 80.25 / 78.0). Current streak: W3",
+    "At home: 79.33 scored / 66.0 allowed per game",
+    "Record 5-3 (home 2-1)",
+    "Price moved -355 \u2192 -360 since opening, money moving toward USM"
+   ],
+   "home": {
+    "name": "Southern Miss Golden Eagles",
+    "abbr": "USM"
+   },
+   "away": {
+    "name": "Grambling Tigers",
+    "abbr": "GRAM"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxncaambgame/men-s-college-basketball-game/kxncaambgame-26nov29gramusm",
+    "price": 76,
+    "ticker": "KXNCAAMBGAME-26NOV29GRAMUSM-USM",
+    "contract": "Yes \u00b7 Southern Miss",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -340
+  },
+  "401910060:KXNBAGAME-26NOV29MINSAC-MIN:yes": {
+   "id": "401910060:KXNBAGAME-26NOV29MINSAC-MIN:yes",
+   "sport": "nba",
+   "game_id": "401910060",
+   "short": "MIN @ SAC",
+   "game": "Minnesota Timberwolves at Sacramento Kings",
+   "start": "2026-11-30T02:00Z",
+   "market": "ml",
+   "side": "away",
+   "selection": "MIN to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -340,
+   "p": 0.7775,
+   "p_model": 0.7971,
+   "p_market": 0.7525,
+   "p_breakeven": 0.7728,
+   "edge": 0.0047,
+   "ev": 0.0061,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "MIN ranks #11 in offense and #7 in defense of 32 (schedule-adjusted, recent games weighted more)",
+    "Last 10: 7-3, scoring 113.3 and allowing 104.7 pts/game (season: 115.85 / 106.2)",
+    "On the road: 118.14 scored / 109.86 allowed per game",
+    "Record 14-6 (road 5-2)",
+    "Injuries: Jaylen Clark (G, Out), LaMelo Ball (G, Out), Donte DiVincenzo (G, Out)",
+    "Price moved -356 \u2192 -360 since opening, money moving toward MIN"
+   ],
+   "home": {
+    "name": "Sacramento Kings",
+    "abbr": "SAC"
+   },
+   "away": {
+    "name": "Minnesota Timberwolves",
+    "abbr": "MIN"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnbagame/nba-game/kxnbagame-26nov29minsac",
+    "price": 76,
+    "ticker": "KXNBAGAME-26NOV29MINSAC-MIN",
+    "contract": "Yes \u00b7 Minnesota",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -340
+  },
+  "401873092:KXNFLGAME-26NOV29WASARI-WAS:yes": {
+   "id": "401873092:KXNFLGAME-26NOV29WASARI-WAS:yes",
+   "sport": "nfl",
+   "game_id": "401873092",
+   "short": "WSH @ ARI",
+   "game": "Washington Commanders at Arizona Cardinals",
+   "start": "2026-11-29T21:25Z",
+   "market": "ml",
+   "side": "away",
+   "selection": "WSH to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -290,
+   "p": 0.7277,
+   "p_model": 0.6403,
+   "p_market": 0.7228,
+   "p_breakeven": 0.7438,
+   "edge": -0.0161,
+   "ev": -0.0216,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "WSH ranks #20 in offense and #20 in defense of 32 (schedule-adjusted, recent games weighted more)",
+    "Last 10: 4-6, scoring 21.8 and allowing 24.3 pts/game (season: 21.8 / 24.3)",
+    "On the road: 20.75 scored / 26.25 allowed per game",
+    "Record 4-5-1 (road 1-3)",
+    "Injuries: Amik Robertson (CB, Out), Laremy Tunsil (OT, Injured Reserve), Dyami Brown (WR, Injured Reserve), Daron Payne (DT, Injured Reserve)",
+    "Price moved -218 \u2192 -307 since opening, money moving toward WSH"
+   ],
+   "home": {
+    "name": "Arizona Cardinals",
+    "abbr": "ARI"
+   },
+   "away": {
+    "name": "Washington Commanders",
+    "abbr": "WSH"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnflgame/nfl-game/kxnflgame-26nov29wasari",
+    "price": 73,
+    "ticker": "KXNFLGAME-26NOV29WASARI-WAS",
+    "contract": "Yes \u00b7 Washington",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -290
+  },
+  "401917552:KXNCAAMBGAME-26NOV29PORTSTAN-STAN:yes": {
+   "id": "401917552:KXNCAAMBGAME-26NOV29PORTSTAN-STAN:yes",
+   "sport": "ncaab",
+   "game_id": "401917552",
+   "short": "PORT @ STAN",
+   "game": "Portland Pilots at Stanford Cardinal",
+   "start": "2026-11-29T21:00Z",
+   "market": "ml",
+   "side": "home",
+   "selection": "STAN to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -1684,
+   "p": 0.9343,
+   "p_model": 0.8007,
+   "p_market": 0.9307,
+   "p_breakeven": 0.9439,
+   "edge": -0.0096,
+   "ev": -0.0102,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "STAN ranks #342 in offense and #118 in defense of 380 (schedule-adjusted, recent games weighted more)",
+    "Last 8: 5-3, scoring 73.25 and allowing 67.38 pts/game (season: 73.25 / 67.38)",
+    "At home: 75.67 scored / 66.17 allowed per game",
+    "Record 5-3 (home 5-0)",
+    "Price moved -2800 \u2192 -2100 since opening, money moving away from STAN"
+   ],
+   "home": {
+    "name": "Stanford Cardinal",
+    "abbr": "STAN"
+   },
+   "away": {
+    "name": "Portland Pilots",
+    "abbr": "PORT"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxncaambgame/men-s-college-basketball-game/kxncaambgame-26nov29portstan",
+    "price": 94,
+    "ticker": "KXNCAAMBGAME-26NOV29PORTSTAN-STAN",
+    "contract": "Yes \u00b7 Stanford",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -1684
+  },
+  "401873092:KXNFLTOTAL-26NOV29WASARI-26:yes": {
+   "id": "401873092:KXNFLTOTAL-26NOV29WASARI-26:yes",
+   "sport": "nfl",
+   "game_id": "401873092",
+   "short": "WSH @ ARI",
+   "game": "Washington Commanders at Arizona Cardinals",
+   "start": "2026-11-29T21:25Z",
+   "market": "total",
+   "side": "over",
+   "line": 25.5,
+   "selection": "Over 25.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -1236,
+   "p": 0.9242,
+   "p_model": 0.9351,
+   "p_market": 0.9109,
+   "p_breakeven": 0.9252,
+   "edge": -0.001,
+   "ev": -0.0011,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "WSH: 21.8 scored / 24.3 allowed per game this season; last 10: 21.8 / 24.3",
+    "ARI: 17.36 scored / 29.36 allowed per game this season; last 10: 16.5 / 30.9",
+    "Line moved from +47.5 to +42.5 since opening (total)",
+    "\u26a0 The line has moved against this side since opening (a sharp-money signal), so the model defers more to the market"
+   ],
+   "home": {
+    "name": "Arizona Cardinals",
+    "abbr": "ARI"
+   },
+   "away": {
+    "name": "Washington Commanders",
+    "abbr": "WSH"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnfltotal/pro-football-total-points/kxnfltotal-26nov29wasari",
+    "price": 92,
+    "ticker": "KXNFLTOTAL-26NOV29WASARI-26",
+    "contract": "Yes \u00b7 Over 25.5",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -1236
+  },
+  "401910056:KXNBAGAME-26NOV29ATLNYK-NYK:yes": {
+   "id": "401910056:KXNBAGAME-26NOV29ATLNYK-NYK:yes",
+   "sport": "nba",
+   "game_id": "401910056",
+   "short": "ATL @ NY",
+   "game": "Atlanta Hawks at New York Knicks",
+   "start": "2026-11-29T23:00Z",
+   "market": "ml",
+   "side": "home",
+   "selection": "NY to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -208,
+   "p": 0.6653,
+   "p_model": 0.6813,
+   "p_market": 0.6471,
+   "p_breakeven": 0.6757,
+   "edge": -0.0104,
+   "ev": -0.0154,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "NY ranks #23 in offense and #1 in defense of 32 (schedule-adjusted, recent games weighted more)",
+    "Last 10: 7-3, scoring 108.9 and allowing 102.7 pts/game (season: 109.37 / 103.42)",
+    "At home: 110.09 scored / 101.91 allowed per game",
+    "Record 12-7 (home 7-4)",
+    "Injuries: Jordan Clarkson (G, Out), Miles McBride (G, Out), OG Anunoby (F, Out), Andre Drummond (C, Out)",
+    "Playing the 2nd night of a back-to-back (historically worth about -1 to -1.5 pts in the NBA; tired legs and often the backup goalie in the NHL)",
+    "Price moved -246 \u2192 -204 since opening, money moving away from NY",
+    "\u26a0 The line has moved against this side since opening (a sharp-money signal), so the model defers more to the market"
+   ],
+   "home": {
+    "name": "New York Knicks",
+    "abbr": "NY"
+   },
+   "away": {
+    "name": "Atlanta Hawks",
+    "abbr": "ATL"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnbagame/nba-game/kxnbagame-26nov29atlnyk",
+    "price": 66,
+    "ticker": "KXNBAGAME-26NOV29ATLNYK-NYK",
+    "contract": "Yes \u00b7 New York",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -208
+  },
+  "401841334:KXBRASILEIROTOTAL-26NOV29CORGPA-4:no": {
+   "id": "401841334:KXBRASILEIROTOTAL-26NOV29CORGPA-4:no",
+   "sport": "soccer_bra.1",
+   "game_id": "401841334",
+   "short": "GRE @ COR",
+   "game": "Gr\u00eamio at Corinthians",
+   "start": "2026-11-29T21:30Z",
+   "market": "total",
+   "side": "under",
+   "line": 3.5,
+   "selection": "Under 3.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -360,
+   "p": 0.7753,
+   "p_model": 0.7436,
+   "p_market": 0.7624,
+   "p_breakeven": 0.7824,
+   "edge": -0.0071,
+   "ev": -0.0091,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "GRE: 1.11 scored / 1.33 allowed per game this season; last 10: 1.2 / 1.2",
+    "COR: 1.28 scored / 1.33 allowed per game this season; last 10: 1.4 / 1.6"
+   ],
+   "home": {
+    "name": "Corinthians",
+    "abbr": "COR"
+   },
+   "away": {
+    "name": "Gr\u00eamio",
+    "abbr": "GRE"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxbrasileirototal/brasileiro-total/kxbrasileirototal-26nov29corgpa",
+    "price": 77,
+    "ticker": "KXBRASILEIROTOTAL-26NOV29CORGPA-4",
+    "contract": "No \u00b7 Over 3.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -360
+  },
+  "401925898:KXNCAAMBSPREAD-26NOV29NORFWASH-WASH6:yes": {
+   "id": "401925898:KXNCAAMBSPREAD-26NOV29NORFWASH-WASH6:yes",
+   "sport": "ncaab",
+   "game_id": "401925898",
+   "short": "NORF @ WASH",
+   "game": "Norfolk State Spartans at Washington Huskies",
+   "start": "2026-11-30T00:30Z",
+   "market": "spread",
+   "side": "home",
+   "line": -5.5,
+   "selection": "WASH by 5.5+",
+   "group": "Game lines",
+   "market_name": "Spread",
+   "odds": -1684,
+   "p": 0.925,
+   "p_model": 0.7745,
+   "p_market": 0.9216,
+   "p_breakeven": 0.9439,
+   "edge": -0.0189,
+   "ev": -0.02,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "WASH ranks #219 in offense and #183 in defense of 380 (schedule-adjusted, recent games weighted more)",
+    "Last 7: 5-2, scoring 80.57 and allowing 70.57 pts/game (season: 80.57 / 70.57)",
+    "At home: 81.8 scored / 66.2 allowed per game",
+    "Record 5-2 (home 4-0)"
+   ],
+   "home": {
+    "name": "Washington Huskies",
+    "abbr": "WASH"
+   },
+   "away": {
+    "name": "Norfolk State Spartans",
+    "abbr": "NORF"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxncaambspread/men-s-college-basketball-spread/kxncaambspread-26nov29norfwash",
+    "price": 94,
+    "ticker": "KXNCAAMBSPREAD-26NOV29NORFWASH-WASH6",
+    "contract": "Yes \u00b7 Washington wins by over 5.5 points",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -1684
+  },
+  "401841334:KXBRASILEIROTOTAL-26NOV29CORGPA-6:no": {
+   "id": "401841334:KXBRASILEIROTOTAL-26NOV29CORGPA-6:no",
+   "sport": "soccer_bra.1",
+   "game_id": "401841334",
+   "short": "GRE @ COR",
+   "game": "Gr\u00eamio at Corinthians",
+   "start": "2026-11-29T21:30Z",
+   "market": "total",
+   "side": "under",
+   "line": 5.5,
+   "selection": "Under 5.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -2580,
+   "p": 0.9594,
+   "p_model": 0.9516,
+   "p_market": 0.9505,
+   "p_breakeven": 0.9627,
+   "edge": -0.0033,
+   "ev": -0.0034,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "GRE: 1.11 scored / 1.33 allowed per game this season; last 10: 1.2 / 1.2",
+    "COR: 1.28 scored / 1.33 allowed per game this season; last 10: 1.4 / 1.6"
+   ],
+   "home": {
+    "name": "Corinthians",
+    "abbr": "COR"
+   },
+   "away": {
+    "name": "Gr\u00eamio",
+    "abbr": "GRE"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxbrasileirototal/brasileiro-total/kxbrasileirototal-26nov29corgpa",
+    "price": 96,
+    "ticker": "KXBRASILEIROTOTAL-26NOV29CORGPA-6",
+    "contract": "No \u00b7 Over 5.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -2580
+  },
+  "401873091:KXNFLTOTAL-26NOV29SEASF-65:no": {
+   "id": "401873091:KXNFLTOTAL-26NOV29SEASF-65:no",
+   "sport": "nfl",
+   "game_id": "401873091",
+   "short": "SEA @ SF",
+   "game": "Seattle Seahawks at San Francisco 49ers",
+   "start": "2026-11-29T21:25Z",
+   "market": "total",
+   "side": "under",
+   "line": 64.5,
+   "selection": "Under 64.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -2580,
+   "p": 0.9585,
+   "p_model": 0.8974,
+   "p_market": 0.9505,
+   "p_breakeven": 0.9627,
+   "edge": -0.0042,
+   "ev": -0.0044,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "SEA: 22.3 scored / 17.5 allowed per game this season; last 10: 22.3 / 17.5",
+    "SF: 31.6 scored / 20.6 allowed per game this season; last 10: 31.6 / 20.6",
+    "Line moved from +46.5 to +40.5 since opening (total)",
+    "\u26a0 The line has moved against this side since opening (a sharp-money signal), so the model defers more to the market"
+   ],
+   "home": {
+    "name": "San Francisco 49ers",
+    "abbr": "SF"
+   },
+   "away": {
+    "name": "Seattle Seahawks",
+    "abbr": "SEA"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnfltotal/pro-football-total-points/kxnfltotal-26nov29seasf",
+    "price": 96,
+    "ticker": "KXNFLTOTAL-26NOV29SEASF-65",
+    "contract": "No \u00b7 Over 64.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -2580
+  },
+  "401841331:KXBRASILEIROTOTAL-26NOV29INTRBB-1:yes": {
+   "id": "401841331:KXBRASILEIROTOTAL-26NOV29INTRBB-1:yes",
+   "sport": "soccer_bra.1",
+   "game_id": "401841331",
+   "short": "BRA @ INT",
+   "game": "Red Bull Bragantino at Internacional",
+   "start": "2026-11-29T21:30Z",
+   "market": "total",
+   "side": "over",
+   "line": 0.5,
+   "selection": "Over 0.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -2042,
+   "p": 0.949,
+   "p_model": 0.9115,
+   "p_market": 0.9406,
+   "p_breakeven": 0.9533,
+   "edge": -0.0043,
+   "ev": -0.0045,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "BRA: 1.17 scored / 1.22 allowed per game this season; last 10: 1.4 / 1.2",
+    "INT: 1.11 scored / 1.5 allowed per game this season; last 10: 1.3 / 1.5"
+   ],
+   "home": {
+    "name": "Internacional",
+    "abbr": "INT"
+   },
+   "away": {
+    "name": "Red Bull Bragantino",
+    "abbr": "BRA"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxbrasileirototal/brasileiro-total/kxbrasileirototal-26nov29intrbb",
+    "price": 95,
+    "ticker": "KXBRASILEIROTOTAL-26NOV29INTRBB-1",
+    "contract": "Yes \u00b7 Over 0.5",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -2042
+  }
+ },
+ "parlays": [
+  {
+   "legs": [
+    "401873091:KXNFLTOTAL-26NOV29SEASF-26:yes",
+    "401885387:KXLIGAPORTUGALTOTAL-26NOV29FCPSPO-1:yes"
+   ],
+   "n": 2,
+   "mode": "safest",
+   "p": 0.8699,
+   "decimal": 1.145,
+   "american": -690,
+   "ev": -0.004,
+   "tier": "lock",
+   "name": "lock_2",
+   "result": null
+  },
+  {
+   "legs": [
+    "401841330:KXBRASILEIROTOTAL-26NOV29MIRCAP-1:yes",
+    "401910059:KXNBATOTAL-26NOV29LACGSW-244:no",
+    "401873092:KXNFLTOTAL-26NOV29WASARI-26:yes"
+   ],
+   "n": 3,
+   "mode": "safest",
+   "p": 0.8011,
+   "decimal": 1.238,
+   "american": -421,
+   "ev": -0.0086,
+   "tier": "lock",
+   "name": "lock_3",
+   "result": null
+  },
+  {
+   "legs": [
+    "401910060:KXNBAGAME-26NOV29MINSAC-MIN:yes",
+    "401928390:KXNCAAMBGAME-26NOV29GRAMUSM-USM:yes"
+   ],
+   "n": 2,
+   "mode": "safest",
+   "p": 0.5937,
+   "decimal": 1.675,
+   "american": -148,
+   "ev": -0.0057,
+   "tier": "best",
+   "name": "best_2",
+   "result": null
+  },
+  {
+   "legs": [
+    "401912215:KXNCAAMBGAME-26NOV29HAMPAMER-AMER:yes",
+    "401910058:KXNBASPREAD-26NOV29NOPPOR-POR2:yes",
+    "401841334:KXBRASILEIROTOTAL-26NOV29CORGPA-4:no"
+   ],
+   "n": 3,
+   "mode": "safest",
+   "p": 0.4915,
+   "decimal": 2.037,
+   "american": 104,
+   "ev": 0.0011,
+   "tier": "best",
+   "name": "best_3",
+   "result": null
+  }
+ ],
+ "straights": [],
+ "straights_best": [
+  "401917552:KXNCAAMBGAME-26NOV29PORTSTAN-STAN:yes",
+  "401925898:KXNCAAMBSPREAD-26NOV29NORFWASH-WASH6:yes",
+  "401910060:KXNBAGAME-26NOV29MINSAC-MIN:yes",
+  "401892824:KXNHLGAME-26NOV29VANBOS-BOS:yes",
+  "401873092:KXNFLGAME-26NOV29WASARI-WAS:yes",
+  "401910056:KXNBAGAME-26NOV29ATLNYK-NYK:yes",
+  "401841334:KXBRASILEIROTOTAL-26NOV29CORGPA-6:no",
+  "401873091:KXNFLTOTAL-26NOV29SEASF-65:no"
+ ],
+ "locks": [
+  "401920965:KXNCAAMBGAME-26NOV29MOREETSU-ETSU:yes",
+  "401925067:KXNCAAMBSPREAD-26NOV29NICHTXST-TXST7:yes",
+  "401910058:KXNBAGAME-26NOV29NOPPOR-POR:yes",
+  "401873093:KXNFLTOTAL-26NOV29NELAC-19:yes",
+  "401873086:KXNFLTOTAL-26NOV29LVCLE-20:yes",
+  "401885387:KXLIGAPORTUGALTOTAL-26NOV29FCPSPO-6:no",
+  "401841331:KXBRASILEIROTOTAL-26NOV29INTRBB-1:yes",
+  "401936657:KXARGPREMDIVTOTAL-26NOV29BOCGLP-6:no"
+ ]
+}
