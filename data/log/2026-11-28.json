@@ -132,7 +132,7 @@
     "contract": "Yes \u00b7 Over 191.5",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -2580
   },
   "401860926:KXNCAAFGAME-26NOV28BSUCSU-BSU:yes": {
@@ -177,7 +177,7 @@
     "contract": "Yes \u00b7 Boise St.",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1428
   },
   "401871063:KXNCAAFGAME-26NOV28LIBMOSU-LIB:yes": {
@@ -223,7 +223,7 @@
     "contract": "Yes \u00b7 Liberty",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -967
   },
   "401875531:KXEREDIVISIEGAME-26NOV28PSVGAE-PSV:yes": {
@@ -315,7 +315,7 @@
     "contract": "Yes \u00b7 New Jersey",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -183
   },
   "401920890:KXNCAAMBGAME-26NOV28SIEHALL-HALL:yes": {
@@ -407,7 +407,7 @@
     "contract": "Yes \u00b7 Army",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -322
   },
   "401910049:KXNBAGAME-26NOV28OKCMIL-OKC:yes": {
@@ -725,7 +725,7 @@
     "contract": "Yes \u00b7 Real Madrid",
     "buy": "yes"
    },
-   "result": null,
+   "result": "L",
    "close_odds": -719
   },
   "401882790:KXLALIGATOTAL-26NOV28MCFATH-6:no": {
@@ -952,7 +952,7 @@
     "contract": "Yes \u00b7 Royal Charleroi",
     "buy": "yes"
    },
-   "result": null,
+   "result": "L",
    "close_odds": -131
   },
   "401858314:KXNCAAFGAME-26NOV28NDSYR-ND:yes": {
@@ -1134,7 +1134,7 @@
     "contract": "Yes \u00b7 Santa Clara",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -2042
   },
   "401921186:KXNCAAMBGAME-26NOV28BUCKPENN-PENN:yes": {
@@ -1181,7 +1181,7 @@
     "contract": "Yes \u00b7 Penn",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1087
   },
   "401858311:KXNCAAFSPREAD-26NOV28BCMIA-MIA4:yes": {
@@ -1321,7 +1321,7 @@
     "buy": "yes"
    },
    "result": null,
-   "close_odds": -168
+   "close_odds": -175
   },
   "401874977:KXSERIEAGAME-26NOV28INTGEN-INT:yes": {
    "id": "401874977:KXSERIEAGAME-26NOV28INTGEN-INT:yes",
@@ -1365,7 +1365,7 @@
     "contract": "Yes \u00b7 Inter",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -430
   },
   "401882793:KXLALIGATOTAL-26NOV28ELCATM-6:no": {
@@ -1461,7 +1461,8 @@
    "ev": -0.0185,
    "tier": "best",
    "name": "best_2",
-   "result": null
+   "result": "W",
+   "missed": []
   },
   {
    "legs": [
@@ -1477,7 +1478,8 @@
    "ev": 0.0132,
    "tier": "best",
    "name": "best_3",
-   "result": null
+   "result": "W",
+   "missed": []
   }
  ],
  "straights": [],
