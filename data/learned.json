@@ -4,73 +4,73 @@
    "T": 1.06,
    "games": 925,
    "k": 0.9,
-   "loss_after": 387.8,
-   "loss_before": 388.647,
-   "n": 18190
+   "loss_after": 387.722,
+   "loss_before": 388.576,
+   "n": 18288
   },
   "1st period": {
    "T": 1.05,
    "games": 190,
    "k": 0.95,
-   "loss_after": 69.435,
-   "loss_before": 69.795,
-   "n": 584
+   "loss_after": 69.48,
+   "loss_before": 69.84,
+   "n": 586
   },
   "1st quarter": {
    "T": 1.06,
    "games": 210,
    "k": 1.0,
-   "loss_after": 81.587,
-   "loss_before": 82.071,
-   "n": 4339
+   "loss_after": 81.481,
+   "loss_before": 81.97,
+   "n": 4352
   },
   "2nd half": {
    "T": 1.06,
    "games": 302,
    "k": 1.05,
-   "loss_after": 133.907,
-   "loss_before": 134.412,
-   "n": 5532
+   "loss_after": 134.032,
+   "loss_before": 134.529,
+   "n": 5557
   },
   "2nd period": {
    "T": 0.98,
    "games": 189,
    "k": 1.0,
-   "loss_after": 78.333,
-   "loss_before": 78.395,
-   "n": 538
+   "loss_after": 78.81,
+   "loss_before": 78.881,
+   "n": 540
   },
   "2nd quarter": {
    "T": 1.03,
    "games": 209,
    "k": 1.0,
-   "loss_after": 87.95,
-   "loss_before": 88.077,
-   "n": 4168
+   "loss_after": 87.966,
+   "loss_before": 88.092,
+   "n": 4173
   },
   "3rd period": {
    "T": 1.05,
    "games": 190,
    "k": 1.0,
-   "loss_after": 68.476,
-   "loss_before": 68.836,
-   "n": 554
+   "loss_after": 68.473,
+   "loss_before": 68.833,
+   "n": 555
   },
   "3rd quarter": {
    "T": 1.03,
    "games": 210,
    "k": 1.0,
-   "loss_after": 88.488,
-   "loss_before": 88.589,
-   "n": 3956
+   "loss_after": 88.592,
+   "loss_before": 88.691,
+   "n": 3971
   },
   "4th quarter": {
    "T": 1.01,
-   "games": 202,
+   "games": 203,
    "k": 1.0,
-   "loss_after": 92.051,
-   "loss_before": 92.061,
-   "n": 2793
+   "loss_after": 92.342,
+   "loss_before": 92.354,
+   "n": 2815
   },
   "First 5 innings": {
    "T": 1.02,
@@ -82,36 +82,36 @@
   },
   "Game lines": {
    "T": 1.07,
-   "games": 1617,
+   "games": 1631,
    "k": 0.85,
-   "loss_after": 550.726,
-   "loss_before": 552.871,
-   "n": 11130
+   "loss_after": 554.675,
+   "loss_before": 556.818,
+   "n": 11183
   },
   "Game specials": {
    "T": 1.0,
-   "games": 578,
+   "games": 581,
    "k": 0.95,
-   "loss_after": 196.827,
-   "loss_before": 196.834,
-   "n": 3438
+   "loss_after": 197.323,
+   "loss_before": 197.329,
+   "n": 3449
   },
   "Player props": {
    "T": 1.03,
    "games": 392,
    "k": 0.9,
-   "loss_after": 163.871,
-   "loss_before": 164.076,
-   "n": 49590
+   "loss_after": 163.859,
+   "loss_before": 164.067,
+   "n": 50531
   },
   "Team props": {
    "T": 1.05,
    "games": 948,
    "k": 0.9,
-   "loss_after": 391.387,
-   "loss_before": 392.184,
-   "n": 14062
+   "loss_after": 391.483,
+   "loss_before": 392.272,
+   "n": 14125
   }
  },
- "trained_at": "2026-11-30T01:55+00:00"
+ "trained_at": "2026-11-30T11:11+00:00"
 }

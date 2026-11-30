@@ -88,7 +88,7 @@
     "contract": "No \u00b7 Over 243.5",
     "buy": "no"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1428
   },
   "401920965:KXNCAAMBGAME-26NOV29MOREETSU-ETSU:yes": {
@@ -406,7 +406,7 @@
     "contract": "Yes \u00b7 Over 19.5",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -2042
   },
   "401912215:KXNCAAMBGAME-26NOV29HAMPAMER-AMER:yes": {
@@ -548,7 +548,7 @@
     "contract": "Yes \u00b7 Portland wins by over 1.5 points",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -381
   },
   "401892824:KXNHLGAME-26NOV29VANBOS-BOS:yes": {
@@ -643,7 +643,7 @@
     "contract": "Yes \u00b7 Portland",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -430
   },
   "401928390:KXNCAAMBGAME-26NOV29GRAMUSM-USM:yes": {
@@ -736,7 +736,7 @@
     "contract": "Yes \u00b7 Minnesota",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -381
   },
   "401873092:KXNFLGAME-26NOV29WASARI-WAS:yes": {
@@ -1014,7 +1014,7 @@
     "contract": "Yes \u00b7 Washington wins by over 5.5 points",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1684
   },
   "401841334:KXBRASILEIROTOTAL-26NOV29CORGPA-6:no": {
@@ -1183,7 +1183,8 @@
    "ev": -0.0086,
    "tier": "lock",
    "name": "lock_3",
-   "result": null
+   "result": "W",
+   "missed": []
   },
   {
    "legs": [
