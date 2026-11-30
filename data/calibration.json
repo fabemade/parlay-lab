@@ -1,11 +1,11 @@
 {
  "nfl": {
-  "margin_k": 1.03,
-  "total_k": 0.597,
-  "margin_sd": 12.38,
-  "total_sd": 13.92,
-  "n": 317,
-  "updated": "2026-11-29"
+  "margin_k": 1.02,
+  "total_k": 0.586,
+  "margin_sd": 12.39,
+  "total_sd": 13.78,
+  "n": 312,
+  "updated": "2026-11-30"
  },
  "cfb": {
   "margin_k": 0.938,
@@ -13,87 +13,87 @@
   "margin_sd": 17.19,
   "total_sd": 15.91,
   "n": 1060,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "nba": {
-  "margin_k": 1.055,
-  "total_k": 0.9,
-  "margin_sd": 15.0,
-  "total_sd": 19.01,
-  "n": 788,
-  "updated": "2026-11-29"
+  "margin_k": 1.027,
+  "total_k": 0.878,
+  "margin_sd": 15.01,
+  "total_sd": 19.02,
+  "n": 796,
+  "updated": "2026-11-30"
  },
  "wnba": {
-  "margin_k": 1.024,
-  "total_k": 0.903,
-  "margin_sd": 12.84,
-  "total_sd": 19.32,
-  "n": 280,
-  "updated": "2026-11-29"
+  "margin_k": 1.029,
+  "total_k": 0.949,
+  "margin_sd": 13.01,
+  "total_sd": 19.21,
+  "n": 259,
+  "updated": "2026-11-30"
  },
  "mlb": {
   "margin_k": 0.7,
-  "total_k": 0.493,
-  "margin_sd": 4.54,
-  "total_sd": 4.45,
-  "n": 2228,
-  "updated": "2026-11-29"
+  "total_k": 0.499,
+  "margin_sd": 4.55,
+  "total_sd": 4.46,
+  "n": 2215,
+  "updated": "2026-11-30"
  },
  "nhl": {
-  "margin_k": 0.891,
+  "margin_k": 0.899,
   "total_k": 0.3,
   "margin_sd": 2.53,
   "total_sd": 2.34,
-  "n": 840,
-  "updated": "2026-11-29"
+  "n": 831,
+  "updated": "2026-11-30"
  },
  "soccer_eng.1": {
-  "margin_k": 0.905,
+  "margin_k": 0.942,
   "total_k": 0.3,
-  "margin_sd": 1.56,
-  "total_sd": 1.64,
-  "n": 361,
-  "updated": "2026-11-29"
+  "margin_sd": 1.55,
+  "total_sd": 1.65,
+  "n": 362,
+  "updated": "2026-11-30"
  },
  "soccer_esp.1": {
-  "margin_k": 1.205,
-  "total_k": 0.911,
-  "margin_sd": 1.53,
-  "total_sd": 1.64,
+  "margin_k": 1.173,
+  "total_k": 0.941,
+  "margin_sd": 1.54,
+  "total_sd": 1.65,
   "n": 370,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "soccer_ita.1": {
-  "margin_k": 1.434,
-  "total_k": 0.689,
+  "margin_k": 1.456,
+  "total_k": 0.634,
   "margin_sd": 1.6,
   "total_sd": 1.6,
-  "n": 369,
-  "updated": "2026-11-29"
+  "n": 380,
+  "updated": "2026-11-30"
  },
  "soccer_ger.1": {
-  "margin_k": 1.039,
-  "total_k": 0.747,
-  "margin_sd": 1.85,
-  "total_sd": 1.76,
-  "n": 275,
-  "updated": "2026-11-29"
+  "margin_k": 1.037,
+  "total_k": 0.74,
+  "margin_sd": 1.86,
+  "total_sd": 1.75,
+  "n": 278,
+  "updated": "2026-11-30"
  },
  "soccer_fra.1": {
-  "margin_k": 0.953,
+  "margin_k": 1.004,
   "total_k": 0.3,
   "margin_sd": 1.7,
-  "total_sd": 1.76,
-  "n": 286,
-  "updated": "2026-11-29"
+  "total_sd": 1.77,
+  "n": 276,
+  "updated": "2026-11-30"
  },
  "soccer_usa.1": {
-  "margin_k": 0.763,
-  "total_k": 0.572,
+  "margin_k": 0.754,
+  "total_k": 0.561,
   "margin_sd": 1.71,
   "total_sd": 1.8,
-  "n": 502,
-  "updated": "2026-11-29"
+  "n": 503,
+  "updated": "2026-11-30"
  },
  "soccer_uefa.champions": {
   "margin_k": 1.332,
@@ -101,15 +101,15 @@
   "margin_sd": 2.11,
   "total_sd": 2.03,
   "n": 132,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "soccer_mex.1": {
-  "margin_k": 0.995,
+  "margin_k": 1.002,
   "total_k": 0.3,
   "margin_sd": 1.58,
   "total_sd": 1.71,
   "n": 325,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "soccer_uefa.europa": {
   "margin_k": 0.779,
@@ -117,55 +117,55 @@
   "margin_sd": 1.7,
   "total_sd": 1.59,
   "n": 120,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "soccer_ned.1": {
-  "margin_k": 1.339,
-  "total_k": 0.563,
-  "margin_sd": 1.88,
+  "margin_k": 1.302,
+  "total_k": 0.556,
+  "margin_sd": 1.87,
   "total_sd": 1.72,
   "n": 286,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "soccer_por.1": {
-  "margin_k": 1.129,
-  "total_k": 0.477,
-  "margin_sd": 1.58,
+  "margin_k": 1.139,
+  "total_k": 0.439,
+  "margin_sd": 1.59,
   "total_sd": 1.52,
-  "n": 269,
-  "updated": "2026-11-29"
+  "n": 274,
+  "updated": "2026-11-30"
  },
  "soccer_bel.1": {
-  "margin_k": 1.269,
-  "total_k": 0.438,
-  "margin_sd": 1.78,
+  "margin_k": 1.194,
+  "total_k": 0.429,
+  "margin_sd": 1.79,
   "total_sd": 1.78,
   "n": 280,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "soccer_tur.1": {
-  "margin_k": 1.157,
-  "total_k": 0.819,
-  "margin_sd": 1.73,
+  "margin_k": 1.208,
+  "total_k": 0.895,
+  "margin_sd": 1.74,
   "total_sd": 1.6,
-  "n": 284,
-  "updated": "2026-11-29"
+  "n": 283,
+  "updated": "2026-11-30"
  },
  "soccer_sco.1": {
-  "margin_k": 1.157,
+  "margin_k": 1.136,
   "total_k": 0.3,
-  "margin_sd": 1.85,
-  "total_sd": 1.77,
-  "n": 207,
-  "updated": "2026-11-29"
+  "margin_sd": 1.84,
+  "total_sd": 1.76,
+  "n": 211,
+  "updated": "2026-11-30"
  },
  "soccer_eng.2": {
-  "margin_k": 0.842,
+  "margin_k": 0.836,
   "total_k": 0.3,
   "margin_sd": 1.66,
   "total_sd": 1.52,
-  "n": 574,
-  "updated": "2026-11-29"
+  "n": 585,
+  "updated": "2026-11-30"
  },
  "soccer_eng.3": {
   "margin_k": 0.938,
@@ -173,31 +173,31 @@
   "margin_sd": 1.69,
   "total_sd": 1.65,
   "n": 532,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "soccer_ger.2": {
-  "margin_k": 0.797,
+  "margin_k": 0.7,
   "total_k": 0.3,
   "margin_sd": 1.62,
   "total_sd": 1.73,
-  "n": 268,
-  "updated": "2026-11-29"
+  "n": 276,
+  "updated": "2026-11-30"
  },
  "soccer_esp.2": {
   "margin_k": 0.903,
-  "total_k": 0.511,
+  "total_k": 0.576,
   "margin_sd": 1.59,
-  "total_sd": 1.59,
-  "n": 473,
-  "updated": "2026-11-29"
+  "total_sd": 1.58,
+  "n": 459,
+  "updated": "2026-11-30"
  },
  "soccer_ita.2": {
-  "margin_k": 1.017,
-  "total_k": 0.356,
-  "margin_sd": 1.49,
-  "total_sd": 1.45,
-  "n": 365,
-  "updated": "2026-11-29"
+  "margin_k": 1.051,
+  "total_k": 0.314,
+  "margin_sd": 1.52,
+  "total_sd": 1.46,
+  "n": 378,
+  "updated": "2026-11-30"
  },
  "soccer_fra.2": {
   "margin_k": 0.951,
@@ -205,23 +205,23 @@
   "margin_sd": 1.49,
   "total_sd": 1.8,
   "n": 262,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "soccer_bra.1": {
-  "margin_k": 1.048,
+  "margin_k": 1.011,
   "total_k": 0.3,
   "margin_sd": 1.54,
-  "total_sd": 1.54,
-  "n": 417,
-  "updated": "2026-11-29"
+  "total_sd": 1.51,
+  "n": 410,
+  "updated": "2026-11-30"
  },
  "soccer_arg.1": {
-  "margin_k": 0.949,
-  "total_k": 0.584,
-  "margin_sd": 1.35,
+  "margin_k": 0.916,
+  "total_k": 0.587,
+  "margin_sd": 1.36,
   "total_sd": 1.4,
-  "n": 524,
-  "updated": "2026-11-29"
+  "n": 519,
+  "updated": "2026-11-30"
  },
  "soccer_ksa.1": {
   "margin_k": 1.348,
@@ -229,7 +229,7 @@
   "margin_sd": 1.68,
   "total_sd": 1.75,
   "n": 313,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "soccer_uefa.nations": {
   "margin_k": 1.473,
@@ -237,7 +237,7 @@
   "margin_sd": 2.0,
   "total_sd": 1.84,
   "n": 1622,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "soccer_fifa.friendly": {
   "margin_k": 1.473,
@@ -245,7 +245,7 @@
   "margin_sd": 2.0,
   "total_sd": 1.84,
   "n": 1622,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "soccer_concacaf.nations.league": {
   "margin_k": 1.473,
@@ -253,14 +253,14 @@
   "margin_sd": 2.0,
   "total_sd": 1.84,
   "n": 1622,
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
  },
  "ncaab": {
   "margin_k": 0.7,
-  "total_k": 0.825,
-  "margin_sd": 15.85,
-  "total_sd": 17.82,
-  "n": 631,
-  "updated": "2026-11-29"
+  "total_k": 0.818,
+  "margin_sd": 15.68,
+  "total_sd": 18.08,
+  "n": 674,
+  "updated": "2026-11-30"
  }
 }

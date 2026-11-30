@@ -43,7 +43,7 @@
     "contract": "Yes \u00b7 Over 0.5",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1428
   },
   "401910059:KXNBATOTAL-26NOV29LACGSW-244:no": {
@@ -134,7 +134,7 @@
     "contract": "Yes \u00b7 East Tennessee St.",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -869
   },
   "401873091:KXNFLTOTAL-26NOV29SEASF-26:yes": {
@@ -180,7 +180,7 @@
     "contract": "Yes \u00b7 Over 25.5",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1428
   },
   "401936657:KXARGPREMDIVTOTAL-26NOV29BOCGLP-6:no": {
@@ -224,7 +224,7 @@
     "contract": "No \u00b7 Over 5.5",
     "buy": "no"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -2042
   },
   "401885387:KXLIGAPORTUGALTOTAL-26NOV29FCPSPO-6:no": {
@@ -268,7 +268,7 @@
     "contract": "No \u00b7 Over 5.5",
     "buy": "no"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -2042
   },
   "401925067:KXNCAAMBSPREAD-26NOV29NICHTXST-TXST7:yes": {
@@ -316,7 +316,7 @@
     "contract": "Yes \u00b7 Texas St. wins by over 6.5 points",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -967
   },
   "401885387:KXLIGAPORTUGALTOTAL-26NOV29FCPSPO-1:yes": {
@@ -360,7 +360,7 @@
     "contract": "Yes \u00b7 Over 0.5",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1428
   },
   "401873086:KXNFLTOTAL-26NOV29LVCLE-20:yes": {
@@ -453,7 +453,7 @@
     "contract": "Yes \u00b7 American",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -381
   },
   "401873093:KXNFLTOTAL-26NOV29NELAC-19:yes": {
@@ -499,7 +499,7 @@
     "contract": "Yes \u00b7 Over 18.5",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -2042
   },
   "401910058:KXNBASPREAD-26NOV29NOPPOR-POR2:yes": {
@@ -595,7 +595,7 @@
     "contract": "Yes \u00b7 Boston",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -306
   },
   "401910058:KXNBAGAME-26NOV29NOPPOR-POR:yes": {
@@ -689,7 +689,7 @@
     "contract": "Yes \u00b7 Southern Miss",
     "buy": "yes"
    },
-   "result": null,
+   "result": "L",
    "close_odds": -340
   },
   "401910060:KXNBAGAME-26NOV29MINSAC-MIN:yes": {
@@ -737,7 +737,7 @@
     "buy": "yes"
    },
    "result": null,
-   "close_odds": -340
+   "close_odds": -381
   },
   "401873092:KXNFLGAME-26NOV29WASARI-WAS:yes": {
    "id": "401873092:KXNFLGAME-26NOV29WASARI-WAS:yes",
@@ -783,7 +783,7 @@
     "contract": "Yes \u00b7 Washington",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -290
   },
   "401917552:KXNCAAMBGAME-26NOV29PORTSTAN-STAN:yes": {
@@ -829,7 +829,7 @@
     "contract": "Yes \u00b7 Stanford",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1684
   },
   "401873092:KXNFLTOTAL-26NOV29WASARI-26:yes": {
@@ -875,7 +875,7 @@
     "contract": "Yes \u00b7 Over 25.5",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1236
   },
   "401910056:KXNBAGAME-26NOV29ATLNYK-NYK:yes": {
@@ -924,7 +924,7 @@
     "contract": "Yes \u00b7 New York",
     "buy": "yes"
    },
-   "result": null,
+   "result": "L",
    "close_odds": -208
   },
   "401841334:KXBRASILEIROTOTAL-26NOV29CORGPA-4:no": {
@@ -968,7 +968,7 @@
     "contract": "No \u00b7 Over 3.5",
     "buy": "no"
    },
-   "result": null,
+   "result": "L",
    "close_odds": -360
   },
   "401925898:KXNCAAMBSPREAD-26NOV29NORFWASH-WASH6:yes": {
@@ -1058,7 +1058,7 @@
     "contract": "No \u00b7 Over 5.5",
     "buy": "no"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -2580
   },
   "401873091:KXNFLTOTAL-26NOV29SEASF-65:no": {
@@ -1104,7 +1104,7 @@
     "contract": "No \u00b7 Over 64.5",
     "buy": "no"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -2580
   },
   "401841331:KXBRASILEIROTOTAL-26NOV29INTRBB-1:yes": {
@@ -1148,7 +1148,7 @@
     "contract": "Yes \u00b7 Over 0.5",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -2042
   }
  },
@@ -1166,7 +1166,8 @@
    "ev": -0.004,
    "tier": "lock",
    "name": "lock_2",
-   "result": null
+   "result": "W",
+   "missed": []
   },
   {
    "legs": [
@@ -1197,7 +1198,10 @@
    "ev": -0.0057,
    "tier": "best",
    "name": "best_2",
-   "result": null
+   "result": "L",
+   "missed": [
+    "401928390:KXNCAAMBGAME-26NOV29GRAMUSM-USM:yes"
+   ]
   },
   {
    "legs": [
@@ -1213,7 +1217,10 @@
    "ev": 0.0011,
    "tier": "best",
    "name": "best_3",
-   "result": null
+   "result": "L",
+   "missed": [
+    "401841334:KXBRASILEIROTOTAL-26NOV29CORGPA-4:no"
+   ]
   }
  ],
  "straights": [],
