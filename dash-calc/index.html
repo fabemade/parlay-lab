@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dash Offer Check</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one column, offer inputs on top, verdict pinned right under them, details and settings fold below. */
+:root {
+  --bg: #f3f4f1;
+  --surface: #ffffff;
+  --ink: #1b1f1d;
+  --muted: #5f6762;
+  --line: #d9ddd7;
+  --accent: #1f6f5c;
+  --accent-ink: #ffffff;
+  --go: #1d7a3e;
+  --go-bg: #e3f3e8;
+  --maybe: #946300;
+  --maybe-bg: #fbf0d6;
+  --no: #b3261e;
+  --no-bg: #fbe4e1;
+  --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111513; --surface: #1a1f1c; --ink: #e8ece9; --muted: #9aa49e; --line: #2c3430;
+    --accent: #4fb89a; --accent-ink: #0d1411;
+    --go: #5fd08a; --go-bg: #15301f; --maybe: #f0c060; --maybe-bg: #33290f; --no: #ff8a80; --no-bg: #3a1a17;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111513; --surface: #1a1f1c; --ink: #e8ece9; --muted: #9aa49e; --line: #2c3430;
+  --accent: #4fb89a; --accent-ink: #0d1411;
+  --go: #5fd08a; --go-bg: #15301f; --maybe: #f0c060; --maybe-bg: #33290f; --no: #ff8a80; --no-bg: #3a1a17;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.45;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 16px 48px;
+}
+.wrap { max-width: 560px; margin: 0 auto; display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-weight: 700; font-size: 30px; letter-spacing: .01em; margin: 0; text-wrap: balance; }
+.sub { color: var(--muted); margin: 2px 0 0; font-size: 13px; }
+h2 { font-family: var(--display); font-weight: 600; font-size: 20px; margin: 0 0 8px; letter-spacing: .02em; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+label.f { display: grid; gap: 4px; font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; min-width: 0; }
+.in { display: flex; align-items: center; border: 1px solid var(--line); border-radius: 9px; background: var(--bg); padding: 0 10px; }
+.in span { color: var(--muted); font-family: var(--mono); font-size: 14px; }
+.in input { width: 100%; min-width: 0; border: 0; background: transparent; color: var(--ink); font: 600 22px var(--mono); padding: 10px 4px; outline: none; font-variant-numeric: tabular-nums; }
+.in:focus-within { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 30%, transparent); }
+.small .in input { font-size: 17px; padding: 8px 4px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 999px; padding: 7px 12px; font: 500 13px var(--body); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.chip:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.row-label { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin: 12px 0 6px; }
+.verdict { border-radius: 12px; padding: 16px; display: grid; gap: 6px; border: 1px solid transparent; }
+.verdict.go { background: var(--go-bg); border-color: var(--go); }
+.verdict.maybe { background: var(--maybe-bg); border-color: var(--maybe); }
+.verdict.no { background: var(--no-bg); border-color: var(--no); }
+.vword { font-family: var(--display); font-weight: 700; font-size: 40px; line-height: 1; letter-spacing: .02em; }
+.go .vword { color: var(--go); } .maybe .vword { color: var(--maybe); } .no .vword { color: var(--no); }
+.vline { font-size: 14px; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 6px; }
+.stat { display: grid; gap: 2px; min-width: 0; }
+.stat b { font: 600 20px var(--mono); font-variant-numeric: tabular-nums; }
+.stat small { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+ul.checks { list-style: none; padding: 0; margin: 4px 0 0; display: grid; gap: 4px; font-size: 14px; }
+ul.checks li { display: flex; gap: 8px; align-items: baseline; }
+.mark { font-family: var(--mono); font-weight: 600; width: 1.2em; flex: none; }
+.ok { color: var(--go); } .bad { color: var(--no); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+td { padding: 6px 0; border-bottom: 1px solid var(--line); }
+td:last-child { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+tr.total td { font-weight: 600; border-bottom: 0; }
+details > summary { cursor: pointer; font-family: var(--display); font-weight: 600; font-size: 20px; letter-spacing: .02em; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+details > summary::after { content: "+"; font-family: var(--mono); color: var(--muted); }
+details[open] > summary::after { content: "–"; }
+details > summary::-webkit-details-marker { display: none; }
+details .body { margin-top: 10px; display: grid; gap: 10px; }
+.note { font-size: 13px; color: var(--muted); }
+.costline { font-size: 13px; color: var(--muted); font-family: var(--mono); }
+.prose { max-width: 65ch; display: grid; gap: 10px; font-size: 14px; }
+.prose p, .prose ul { margin: 0; }
+.prose ul { padding-left: 18px; display: grid; gap: 4px; }
+.btn { border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 9px; padding: 8px 12px; font: 500 13px var(--body); cursor: pointer; justify-self: start; }
+.counter { font-size: 14px; }
+.counter b { font-family: var(--mono); }
+@media (max-width: 380px) { .grid3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: no-preference) { .verdict { transition: background-color .2s, border-color .2s; } }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <h1>Dash Offer Check</h1>
+    <p class="sub">Type in what the offer screen shows. Your car costs and goals are under Settings.</p>
+  </header>
+
+  <section class="card" aria-labelledby="offer-h">
+    <h2 id="offer-h">The offer</h2>
+    <div class="grid3">
+      <label class="f" for="pay">Payout
+        <div class="in"><span>$</span><input id="pay" type="number" inputmode="decimal" step="0.25" min="0" value="11.25"></div>
+      </label>
+      <label class="f" for="miles">Miles
+        <div class="in"><input id="miles" type="number" inputmode="decimal" step="0.1" min="0" value="5.2"><span>mi</span></div>
+      </label>
+      <label class="f" for="mins">Minutes
+        <div class="in"><input id="mins" type="number" inputmode="numeric" step="1" min="1" value="22"><span>min</span></div>
+      </label>
+    </div>
+    <p class="note" style="margin:8px 0 0">Minutes = time from accepting to drop-off. Use the "deliver by" time on the offer minus the time now.</p>
+
+    <div class="row-label">Drive back empty</div>
+    <div class="grid2 small">
+      <label class="f" for="ret">Miles back to your zone
+        <div class="in"><input id="ret" type="number" inputmode="decimal" step="0.5" min="0" value="2"><span>mi</span></div>
+      </label>
+      <div class="note" style="align-self:end">Drop-offs far from busy restaurants mean unpaid miles. This counts them, plus the time they take.</div>
+    </div>
+
+    <div class="row-label">Red flags (add time)</div>
+    <div class="chips" id="flags">
+      <button type="button" class="chip" data-min="10" aria-pressed="false" id="f-slow">Slow restaurant +10</button>
+      <button type="button" class="chip" data-min="10" aria-pressed="false" id="f-shop">Shop &amp; pay / grocery +10</button>
+      <button type="button" class="chip" data-min="5" aria-pressed="false" id="f-apt">Apartment / hotel / campus +5</button>
+      <button type="button" class="chip" data-min="5" aria-pressed="false" id="f-park">Bad parking / downtown +5</button>
+    </div>
+  </section>
+
+  <section id="verdict" class="verdict go" aria-live="polite">
+    <div class="vword" id="vword">TAKE IT</div>
+    <div class="vline" id="vline"></div>
+    <div class="stats">
+      <div class="stat"><b id="s-pm">$0</b><small>per mile</small></div>
+      <div class="stat"><b id="s-hr">$0</b><small>net per hour</small></div>
+      <div class="stat"><b id="s-net">$0</b><small>you keep</small></div>
+    </div>
+    <ul class="checks" id="checks"></ul>
+    <div class="counter" id="counter"></div>
+  </section>
+
+  <section class="card">
+    <details id="det-break">
+      <summary>Where the money goes</summary>
+      <div class="body">
+        <table>
+          <tr><td>Payout</td><td id="b-pay"></td></tr>
+          <tr><td>Car cost (<span id="b-mi"></span> mi incl. drive back)</td><td id="b-car"></td></tr>
+          <tr class="total"><td>You keep before taxes</td><td id="b-net"></td></tr>
+          <tr><td>Set aside for taxes</td><td id="b-tax"></td></tr>
+          <tr class="total"><td>You keep after taxes</td><td id="b-after"></td></tr>
+          <tr><td>Total time (incl. flags and drive back)</td><td id="b-time"></td></tr>
+          <tr><td>Gross per hour</td><td id="b-gross"></td></tr>
+          <tr><td>After-tax per hour</td><td id="b-ahr"></td></tr>
+        </table>
+        <p class="note">Taxes use the 2026 IRS mileage deduction (72.5¢/mi) against your payout, then self-employment tax (15.3% on 92.35%) plus your income tax rate. Rough estimate, not tax advice.</p>
+      </div>
+    </details>
+  </section>
+
+  <section class="card">
+    <details id="det-set">
+      <summary>Settings</summary>
+      <div class="body">
+        <div class="row-label" style="margin-top:0">Your car</div>
+        <div class="grid3 small">
+          <label class="f" for="gas">Gas
+            <div class="in"><span>$</span><input id="gas" type="number" inputmode="decimal" step="0.05" min="0" value="3.20"><span>/gal</span></div>
+          </label>
+          <label class="f" for="mpg">MPG
+            <div class="in"><input id="mpg" type="number" inputmode="decimal" step="1" min="1" value="28"></div>
+          </label>
+          <label class="f" for="wear">Wear
+            <div class="in"><input id="wear" type="number" inputmode="decimal" step="1" min="0" value="15"><span>¢/mi</span></div>
+          </label>
+        </div>
+        <div class="costline" id="cpm"></div>
+
+        <div class="row-label">Your rules</div>
+        <div class="grid3 small">
+          <label class="f" for="goal">Goal
+            <div class="in"><span>$</span><input id="goal" type="number" inputmode="decimal" step="1" min="0" value="20"><span>/hr</span></div>
+          </label>
+          <label class="f" for="minpm">Min
+            <div class="in"><span>$</span><input id="minpm" type="number" inputmode="decimal" step="0.25" min="0" value="1.50"><span>/mi</span></div>
+          </label>
+          <label class="f" for="minpay">Min pay
+            <div class="in"><span>$</span><input id="minpay" type="number" inputmode="decimal" step="0.5" min="0" value="6"></div>
+          </label>
+        </div>
+        <div class="grid2 small">
+          <label class="f" for="speed">Drive-back speed
+            <div class="in"><input id="speed" type="number" inputmode="decimal" step="1" min="5" value="25"><span>mph</span></div>
+          </label>
+          <label class="f" for="itax">Income tax rate
+            <div class="in"><input id="itax" type="number" inputmode="decimal" step="1" min="0" max="50" value="10"><span>%</span></div>
+          </label>
+        </div>
+        <p class="note">Wear covers tires, oil, repairs and the car losing value. 12–20¢/mi fits most sedans; use more for trucks, older or high-mileage cars. Settings stay saved on this phone.</p>
+        <button type="button" class="btn" id="reset">Reset to defaults</button>
+      </div>
+    </details>
+  </section>
+
+  <section class="card">
+    <details id="det-how">
+      <summary>How it decides</summary>
+      <div class="body prose">
+        <p>Every offer gets three checks. All three pass: <b>Take it</b>. Close on one: <b>Borderline</b>. Otherwise: <b>Decline</b>.</p>
+        <ul>
+          <li><b>Net per hour ≥ your goal.</b> Payout minus car cost, divided by the real time: the offer's minutes, plus red-flag minutes, plus the drive back. This is the check that matters most, because it is what you actually earn.</li>
+          <li><b>Per mile ≥ your minimum.</b> Payout divided by all miles, including the drive back. Dashers on Reddit use $1/mi as a bare floor and $1.50–$2/mi as the usual target.</li>
+          <li><b>Payout ≥ your minimum pay.</b> Short orders can look great per mile but still cost a full pickup and drop-off. Many dashers skip anything under $6–7.</li>
+        </ul>
+        <p><b>Borderline</b> means net per hour is at least 85% of your goal and only one check failed. Take those when it's slow or the drop-off leaves you somewhere busy.</p>
+        <p>The line under the verdict shows the lowest payout that would pass every check, so you can judge offers that are just under.</p>
+      </div>
+    </details>
+  </section>
+
+  <section class="card">
+    <details id="det-tips">
+      <summary>What experienced dashers say</summary>
+      <div class="body prose">
+        <ul>
+          <li><b>Your car costs more than gas.</b> Gas is about 10–15¢/mi in a 25–30 MPG car. Wear and the car's lost value add another 10–20¢. A $5, 5-mile order nets far less than $5.</li>
+          <li><b>Time beats distance.</b> A long-wait restaurant ruins a good per-mile offer. Learn which spots are always ready and which never are.</li>
+          <li><b>Count the trip back.</b> A drop-off in a quiet suburb means unpaid miles before the next ping.</li>
+          <li><b>Declining is normal.</b> Base pay runs about $2–10 per offer, and tips make up most of good offers. Low offers are usually low tips, and they don't improve if you take them.</li>
+          <li><b>Acceptance rate only matters for Top Dasher</b> (which needs 70%). If you don't need early scheduling, you can decline freely.</li>
+          <li><b>Stacked orders</b> going the same way are often the best offers. Judge the combined payout, miles and time.</li>
+          <li><b>Set aside taxes.</b> No taxes are withheld. Log every mile (the app or a tracker); at 72.5¢/mi the deduction usually wipes out much of the tax.</li>
+        </ul>
+        <p class="note">Rules of thumb come from dasher forums and driver guides; your market may differ. Pay rules and the IRS rate change yearly.</p>
+      </div>
+    </details>
+  </section>
+</div>
+
+<script>
+(function () {
+  const IRS_RATE = 0.725, SE = 0.153 * 0.9235;
+  const KEYS = ["gas", "mpg", "wear", "goal", "minpm", "minpay", "speed", "itax"];
+  const DEFAULTS = {};
+  const $ = (id) => document.getElementById(id);
+  const num = (id) => { const v = parseFloat($(id).value); return isFinite(v) ? v : 0; };
+  const money = (v) => (v < 0 ? "−$" : "$") + Math.abs(v).toFixed(2);
+  const money0 = (v) => (v < 0 ? "−$" : "$") + Math.abs(v).toFixed(v >= 100 ? 0 : 2);
+
+  KEYS.forEach((k) => { DEFAULTS[k] = $(k).value; });
+  try {
+    const saved = JSON.parse(localStorage.getItem("dash-settings") || "{}");
+    KEYS.forEach((k) => { if (saved[k] != null) $(k).value = saved[k]; });
+  } catch (e) {}
+
+  function save() {
+    try {
+      const s = {}; KEYS.forEach((k) => { s[k] = $(k).value; });
+      localStorage.setItem("dash-settings", JSON.stringify(s));
+    } catch (e) {}
+  }
+
+  function flagMinutes() {
+    let m = 0;
+    document.querySelectorAll("#flags .chip").forEach((c) => { if (c.getAttribute("aria-pressed") === "true") m += +c.dataset.min; });
+    return m;
+  }
+
+  function calc() {
+    const pay = num("pay"), miles = num("miles"), mins = Math.max(num("mins"), 1);
+    const ret = num("ret"), speed = Math.max(num("speed"), 5);
+    const cpm = num("gas") / Math.max(num("mpg"), 1) + num("wear") / 100;
+    const totalMiles = miles + ret;
+    const totalMin = mins + flagMinutes() + (ret / speed) * 60;
+    const hours = totalMin / 60;
+    const car = totalMiles * cpm;
+    const net = pay - car;
+    const netHr = net / hours;
+    const perMile = totalMiles > 0 ? pay / totalMiles : Infinity;
+    const taxable = Math.max(pay - IRS_RATE * totalMiles, 0);
+    const tax = taxable * SE + taxable * (num("itax") / 100);
+    const after = net - tax;
+
+    const goal = num("goal"), minpm = num("minpm"), minpay = num("minpay");
+    const checks = [
+      { ok: netHr >= goal, text: `Net ${money(netHr)}/hr vs your ${money0(goal)}/hr goal` },
+      { ok: perMile >= minpm, text: `${isFinite(perMile) ? money(perMile) : "—"}/mi vs your ${money(minpm)}/mi minimum` },
+      { ok: pay >= minpay, text: `${money(pay)} payout vs your ${money0(minpay)} minimum` },
+    ];
+    const fails = checks.filter((c) => !c.ok).length;
+    let cls, word;
+    if (fails === 0) { cls = "go"; word = "TAKE IT"; }
+    else if (fails === 1 && netHr >= goal * 0.85) { cls = "maybe"; word = "BORDERLINE"; }
+    else { cls = "no"; word = "DECLINE"; }
+
+    const needed = Math.max(goal * hours + car, minpm * totalMiles, minpay);
+
+    $("verdict").className = "verdict " + cls;
+    $("vword").textContent = word;
+    $("vline").textContent = `${Math.round(totalMin)} min and ${totalMiles.toFixed(1)} mi in total, including the drive back.`;
+    $("s-pm").textContent = isFinite(perMile) ? money(perMile) : "—";
+    $("s-hr").textContent = money(netHr);
+    $("s-net").textContent = money(net);
+    $("checks").innerHTML = checks.map((c) =>
+      `<li><span class="mark ${c.ok ? "ok" : "bad"}">${c.ok ? "✓" : "✗"}</span><span>${c.text}</span></li>`).join("");
+    $("counter").innerHTML = pay >= needed
+      ? `Passes everything down to <b>${money(needed)}</b>.`
+      : `Would pass at <b>${money(needed)}</b> or more (${money(needed - pay)} short).`;
+
+    $("b-pay").textContent = money(pay);
+    $("b-mi").textContent = totalMiles.toFixed(1);
+    $("b-car").textContent = "−" + money(car);
+    $("b-net").textContent = money(net);
+    $("b-tax").textContent = "−" + money(tax);
+    $("b-after").textContent = money(after);
+    $("b-time").textContent = Math.round(totalMin) + " min";
+    $("b-gross").textContent = money(pay / hours);
+    $("b-ahr").textContent = money(after / hours);
+    $("cpm").textContent = `Your car costs about ${(cpm * 100).toFixed(1)}¢ per mile (gas ${(num("gas") / Math.max(num("mpg"), 1) * 100).toFixed(1)}¢ + wear ${num("wear").toFixed(0)}¢).`;
+  }
+
+  document.querySelectorAll("input").forEach((el) => el.addEventListener("input", () => { if (KEYS.includes(el.id)) save(); calc(); }));
+  document.querySelectorAll("#flags .chip").forEach((c) => c.addEventListener("click", () => {
+    c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") === "true" ? "false" : "true"); calc();
+  }));
+  $("reset").addEventListener("click", () => { KEYS.forEach((k) => { $(k).value = DEFAULTS[k]; }); save(); calc(); });
+  calc();
+})();
+</script>
+</body>
+</html>
