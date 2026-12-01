@@ -1,0 +1,209 @@
+{
+ "date": "2026-11-30",
+ "locked_at": "2026-11-30T20:14-05:00",
+ "legs": {
+  "401892830:KXNHLTOTAL-26NOV30MTLUTA-10:no": {
+   "id": "401892830:KXNHLTOTAL-26NOV30MTLUTA-10:no",
+   "sport": "nhl",
+   "game_id": "401892830",
+   "short": "MTL @ UTA",
+   "game": "Montreal Canadiens at Utah Mammoth",
+   "start": "2026-12-01T02:30Z",
+   "market": "total",
+   "side": "under",
+   "line": 9.5,
+   "selection": "Under 9.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -1087,
+   "p": 0.9123,
+   "p_model": 0.8766,
+   "p_market": 0.901,
+   "p_breakeven": 0.9157,
+   "edge": -0.0034,
+   "ev": -0.0037,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "MTL: 2.96 scored / 3.15 allowed per game this season; last 10: 1.9 / 3.2",
+    "UTA: 3.43 scored / 3.57 allowed per game this season; last 10: 3.3 / 3.7"
+   ],
+   "home": {
+    "name": "Utah Mammoth",
+    "abbr": "UTA"
+   },
+   "away": {
+    "name": "Montreal Canadiens",
+    "abbr": "MTL"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnhltotal/nhl-total-goals/kxnhltotal-26nov30mtluta",
+    "price": 91,
+    "ticker": "KXNHLTOTAL-26NOV30MTLUTA-10",
+    "contract": "No \u00b7 Over 9.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -1087
+  },
+  "401910067:KXNBATOTAL-26NOV30NOPSAC-205:yes": {
+   "id": "401910067:KXNBATOTAL-26NOV30NOPSAC-205:yes",
+   "sport": "nba",
+   "game_id": "401910067",
+   "short": "NO @ SAC",
+   "game": "New Orleans Pelicans at Sacramento Kings",
+   "start": "2026-12-01T03:00Z",
+   "market": "total",
+   "side": "over",
+   "line": 204.5,
+   "selection": "Over 204.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -2042,
+   "p": 0.9502,
+   "p_model": 0.937,
+   "p_market": 0.9406,
+   "p_breakeven": 0.9533,
+   "edge": -0.0031,
+   "ev": -0.0033,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "NO: 113.81 scored / 121.14 allowed per game this season; last 10: 109.8 / 119.8",
+    "SAC: 106.53 scored / 119.68 allowed per game this season; last 10: 104.1 / 116.4",
+    "Line moved from +226.5 to +231.5 since opening (total)"
+   ],
+   "home": {
+    "name": "Sacramento Kings",
+    "abbr": "SAC"
+   },
+   "away": {
+    "name": "New Orleans Pelicans",
+    "abbr": "NO"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnbatotal/nba-total/kxnbatotal-26nov30nopsac",
+    "price": 95,
+    "ticker": "KXNBATOTAL-26NOV30NOPSAC-205",
+    "contract": "Yes \u00b7 Over 204.5",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -2042
+  },
+  "401921735:KXNCAAMBTOTAL-26NOV30MONTASU-120:yes": {
+   "id": "401921735:KXNCAAMBTOTAL-26NOV30MONTASU-120:yes",
+   "sport": "ncaab",
+   "game_id": "401921735",
+   "short": "MONT @ ASU",
+   "game": "Montana Grizzlies at Arizona State Sun Devils",
+   "start": "2026-12-01T02:00Z",
+   "market": "total",
+   "side": "over",
+   "line": 119.5,
+   "selection": "Over 119.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -1684,
+   "p": 0.9268,
+   "p_model": 0.9364,
+   "p_market": 0.9126,
+   "p_breakeven": 0.9439,
+   "edge": -0.0171,
+   "ev": -0.0181,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "MONT: 73.17 scored / 66.83 allowed per game this season; last 6: 73.17 / 66.83",
+    "ASU: 82.14 scored / 70.29 allowed per game this season; last 7: 82.14 / 70.29",
+    "Line moved from +140.5 to +142.5 since opening (total)"
+   ],
+   "home": {
+    "name": "Arizona State Sun Devils",
+    "abbr": "ASU"
+   },
+   "away": {
+    "name": "Montana Grizzlies",
+    "abbr": "MONT"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxncaambtotal/men-s-college-basketball-total-points/kxncaambtotal-26nov30montasu",
+    "price": 94,
+    "ticker": "KXNCAAMBTOTAL-26NOV30MONTASU-120",
+    "contract": "Yes \u00b7 Over 119.5",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -1684
+  },
+  "401910067:KXNBATOTAL-26NOV30NOPSAC-255:no": {
+   "id": "401910067:KXNBATOTAL-26NOV30NOPSAC-255:no",
+   "sport": "nba",
+   "game_id": "401910067",
+   "short": "NO @ SAC",
+   "game": "New Orleans Pelicans at Sacramento Kings",
+   "start": "2026-12-01T03:00Z",
+   "market": "total",
+   "side": "under",
+   "line": 254.5,
+   "selection": "Under 254.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -1087,
+   "p": 0.9117,
+   "p_model": 0.8643,
+   "p_market": 0.901,
+   "p_breakeven": 0.9157,
+   "edge": -0.004,
+   "ev": -0.0044,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "NO: 113.81 scored / 121.14 allowed per game this season; last 10: 109.8 / 119.8",
+    "SAC: 106.53 scored / 119.68 allowed per game this season; last 10: 104.1 / 116.4",
+    "Line moved from +226.5 to +231.5 since opening (total)"
+   ],
+   "home": {
+    "name": "Sacramento Kings",
+    "abbr": "SAC"
+   },
+   "away": {
+    "name": "New Orleans Pelicans",
+    "abbr": "NO"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnbatotal/nba-total/kxnbatotal-26nov30nopsac",
+    "price": 91,
+    "ticker": "KXNBATOTAL-26NOV30NOPSAC-255",
+    "contract": "No \u00b7 Over 254.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -1087
+  }
+ },
+ "parlays": [
+  {
+   "legs": [
+    "401892830:KXNHLTOTAL-26NOV30MTLUTA-10:no",
+    "401910067:KXNBATOTAL-26NOV30NOPSAC-255:no"
+   ],
+   "n": 2,
+   "mode": "safest",
+   "p": 0.8317,
+   "decimal": 1.192,
+   "american": -520,
+   "ev": -0.0082,
+   "tier": "lock",
+   "name": "lock_2",
+   "result": null
+  }
+ ],
+ "straights": [],
+ "straights_best": [],
+ "locks": [
+  "401910067:KXNBATOTAL-26NOV30NOPSAC-205:yes",
+  "401921735:KXNCAAMBTOTAL-26NOV30MONTASU-120:yes",
+  "401892830:KXNHLTOTAL-26NOV30MTLUTA-10:no"
+ ]
+}
