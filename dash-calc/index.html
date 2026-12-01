@@ -107,7 +107,7 @@ details .body { margin-top: 10px; display: grid; gap: 10px; }
 <div class="wrap">
   <header>
     <h1>Dash Offer Check</h1>
-    <p class="sub">Type in what the offer screen shows. Your car costs and goals are under Settings.</p>
+    <p class="sub">Set up for a 2021 VW Tiguan SE in Iowa. Type in what the offer screen shows; adjust under Settings.</p>
   </header>
 
   <section class="card" aria-labelledby="offer-h">
@@ -180,13 +180,13 @@ details .body { margin-top: 10px; display: grid; gap: 10px; }
         <div class="row-label" style="margin-top:0">Your car</div>
         <div class="grid3 small">
           <label class="f" for="gas">Gas
-            <div class="in"><span>$</span><input id="gas" type="number" inputmode="decimal" step="0.05" min="0" value="3.20"><span>/gal</span></div>
+            <div class="in"><span>$</span><input id="gas" type="number" inputmode="decimal" step="0.05" min="0" value="3.50"><span>/gal</span></div>
           </label>
           <label class="f" for="mpg">MPG
-            <div class="in"><input id="mpg" type="number" inputmode="decimal" step="1" min="1" value="28"></div>
+            <div class="in"><input id="mpg" type="number" inputmode="decimal" step="1" min="1" value="23"></div>
           </label>
           <label class="f" for="wear">Wear
-            <div class="in"><input id="wear" type="number" inputmode="decimal" step="1" min="0" value="15"><span>¢/mi</span></div>
+            <div class="in"><input id="wear" type="number" inputmode="decimal" step="1" min="0" value="18"><span>¢/mi</span></div>
           </label>
         </div>
         <div class="costline" id="cpm"></div>
@@ -208,10 +208,10 @@ details .body { margin-top: 10px; display: grid; gap: 10px; }
             <div class="in"><input id="speed" type="number" inputmode="decimal" step="1" min="5" value="25"><span>mph</span></div>
           </label>
           <label class="f" for="itax">Income tax rate
-            <div class="in"><input id="itax" type="number" inputmode="decimal" step="1" min="0" max="50" value="10"><span>%</span></div>
+            <div class="in"><input id="itax" type="number" inputmode="decimal" step="1" min="0" max="50" value="16"><span>%</span></div>
           </label>
         </div>
-        <p class="note">Wear covers tires, oil, repairs and the car losing value. 12–20¢/mi fits most sedans; use more for trucks, older or high-mileage cars. Settings stay saved on this phone.</p>
+        <p class="note">Wear covers tires, oil, repairs and the car losing value. 18¢/mi is set for a 2021 Tiguan (compact SUV); sedans run 12–15¢, older or high-mileage cars more. MPG 23 is the Tiguan FWD city rating (use 21 for 4Motion AWD). Income tax 16% = about 12% federal + Iowa's flat 3.8%. Settings stay saved on this phone.</p>
         <button type="button" class="btn" id="reset">Reset to defaults</button>
       </div>
     </details>
@@ -264,14 +264,14 @@ details .body { margin-top: 10px; display: grid; gap: 10px; }
 
   KEYS.forEach((k) => { DEFAULTS[k] = $(k).value; });
   try {
-    const saved = JSON.parse(localStorage.getItem("dash-settings") || "{}");
+    const saved = JSON.parse(localStorage.getItem("dash-settings-tiguan") || "{}");
     KEYS.forEach((k) => { if (saved[k] != null) $(k).value = saved[k]; });
   } catch (e) {}
 
   function save() {
     try {
       const s = {}; KEYS.forEach((k) => { s[k] = $(k).value; });
-      localStorage.setItem("dash-settings", JSON.stringify(s));
+      localStorage.setItem("dash-settings-tiguan", JSON.stringify(s));
     } catch (e) {}
   }
 
