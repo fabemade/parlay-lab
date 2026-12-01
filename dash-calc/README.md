@@ -12,7 +12,10 @@ It runs three checks on each offer:
 3. **Payout ≥ minimum pay.**
 
 All pass → Take it. One fails but net/hr is within 85% of goal → Borderline. Else → Decline.
-It also shows the lowest payout that would pass, and an after-tax estimate using the
-2026 IRS mileage rate (72.5¢/mi) and 15.3% self-employment tax.
+It also shows the lowest payout that would pass.
 
-Car cost per mile = gas price ÷ MPG + a wear-and-depreciation allowance (default 15¢/mi).
+Car cost per mile = gas price ÷ MPG + a wear-and-depreciation allowance. Two car presets,
+each with its own saved gas price, MPG and wear:
+
+- 2021 VW Tiguan SE: regular gas, 23 MPG (EPA city, FWD), 18¢/mi wear
+- 2025 Lexus RC 350: premium gas, 20 MPG (EPA city, RWD), 25¢/mi wear

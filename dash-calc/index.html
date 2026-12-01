@@ -56,11 +56,13 @@ h2 { font-family: var(--display); font-weight: 600; font-size: 20px; margin: 0 0
 .grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 label.f { display: grid; gap: 4px; font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; min-width: 0; }
-.in { display: flex; align-items: center; border: 1px solid var(--line); border-radius: 9px; background: var(--bg); padding: 0 10px; }
-.in span { color: var(--muted); font-family: var(--mono); font-size: 14px; }
-.in input { width: 100%; min-width: 0; border: 0; background: transparent; color: var(--ink); font: 600 22px var(--mono); padding: 10px 4px; outline: none; font-variant-numeric: tabular-nums; }
+.in { display: flex; align-items: center; gap: 2px; border: 1px solid var(--line); border-radius: 9px; background: var(--bg); padding: 0 8px; }
+.in span { color: var(--muted); font-family: var(--mono); font-size: 11px; flex: none; }
+.in input { width: 100%; min-width: 0; border: 0; background: transparent; color: var(--ink); font: 600 19px var(--mono); padding: 10px 2px; outline: none; font-variant-numeric: tabular-nums; }
+.in input::-webkit-inner-spin-button, .in input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.in input[type=number] { -moz-appearance: textfield; appearance: textfield; }
 .in:focus-within { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 30%, transparent); }
-.small .in input { font-size: 17px; padding: 8px 4px; }
+.small .in input { font-size: 16px; padding: 8px 2px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip { border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 999px; padding: 7px 12px; font: 500 13px var(--body); cursor: pointer; }
 .chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
@@ -107,11 +109,15 @@ details .body { margin-top: 10px; display: grid; gap: 10px; }
 <div class="wrap">
   <header>
     <h1>Dash Offer Check</h1>
-    <p class="sub">Set up for a 2021 VW Tiguan SE in Iowa. Type in what the offer screen shows; adjust under Settings.</p>
+    <p class="sub">Pick your car, then type in what the offer screen shows.</p>
   </header>
 
   <section class="card" aria-labelledby="offer-h">
-    <h2 id="offer-h">The offer</h2>
+    <div class="chips" id="cars" role="group" aria-label="Car">
+      <button type="button" class="chip" data-car="tiguan" aria-pressed="true" id="car-tiguan">2021 VW Tiguan SE</button>
+      <button type="button" class="chip" data-car="rc350" aria-pressed="false" id="car-rc350">2025 Lexus RC 350</button>
+    </div>
+    <h2 id="offer-h" style="margin-top:12px">The offer</h2>
     <div class="grid3">
       <label class="f" for="pay">Payout
         <div class="in"><span>$</span><input id="pay" type="number" inputmode="decimal" step="0.25" min="0" value="11.25"></div>
@@ -154,33 +160,15 @@ details .body { margin-top: 10px; display: grid; gap: 10px; }
     <div class="counter" id="counter"></div>
   </section>
 
-  <section class="card">
-    <details id="det-break">
-      <summary>Where the money goes</summary>
-      <div class="body">
-        <table>
-          <tr><td>Payout</td><td id="b-pay"></td></tr>
-          <tr><td>Car cost (<span id="b-mi"></span> mi incl. drive back)</td><td id="b-car"></td></tr>
-          <tr class="total"><td>You keep before taxes</td><td id="b-net"></td></tr>
-          <tr><td>Set aside for taxes</td><td id="b-tax"></td></tr>
-          <tr class="total"><td>You keep after taxes</td><td id="b-after"></td></tr>
-          <tr><td>Total time (incl. flags and drive back)</td><td id="b-time"></td></tr>
-          <tr><td>Gross per hour</td><td id="b-gross"></td></tr>
-          <tr><td>After-tax per hour</td><td id="b-ahr"></td></tr>
-        </table>
-        <p class="note">Taxes use the 2026 IRS mileage deduction (72.5¢/mi) against your payout, then self-employment tax (15.3% on 92.35%) plus your income tax rate. Rough estimate, not tax advice.</p>
-      </div>
-    </details>
-  </section>
 
   <section class="card">
     <details id="det-set">
       <summary>Settings</summary>
       <div class="body">
-        <div class="row-label" style="margin-top:0">Your car</div>
+        <div class="row-label" style="margin-top:0">Car: <span id="car-name"></span></div>
         <div class="grid3 small">
-          <label class="f" for="gas">Gas
-            <div class="in"><span>$</span><input id="gas" type="number" inputmode="decimal" step="0.05" min="0" value="3.50"><span>/gal</span></div>
+          <label class="f" for="gas">Gas per gallon
+            <div class="in"><span>$</span><input id="gas" type="number" inputmode="decimal" step="0.05" min="0" value="3.50"></div>
           </label>
           <label class="f" for="mpg">MPG
             <div class="in"><input id="mpg" type="number" inputmode="decimal" step="1" min="1" value="23"></div>
@@ -207,72 +195,59 @@ details .body { margin-top: 10px; display: grid; gap: 10px; }
           <label class="f" for="speed">Drive-back speed
             <div class="in"><input id="speed" type="number" inputmode="decimal" step="1" min="5" value="25"><span>mph</span></div>
           </label>
-          <label class="f" for="itax">Income tax rate
-            <div class="in"><input id="itax" type="number" inputmode="decimal" step="1" min="0" max="50" value="16"><span>%</span></div>
-          </label>
         </div>
-        <p class="note">Wear covers tires, oil, repairs and the car losing value. 18¢/mi is set for a 2021 Tiguan (compact SUV); sedans run 12–15¢, older or high-mileage cars more. MPG 23 is the Tiguan FWD city rating (use 21 for 4Motion AWD). Income tax 16% = about 12% federal + Iowa's flat 3.8%. Settings stay saved on this phone.</p>
-        <button type="button" class="btn" id="reset">Reset to defaults</button>
+        <p class="note" id="car-note"></p>
+        <p class="note">Changes to gas, MPG and wear save to the selected car. Goal and minimums apply to both. Settings stay saved on this phone.</p>
+        <button type="button" class="btn" id="reset">Reset both cars and rules to defaults</button>
       </div>
     </details>
   </section>
 
-  <section class="card">
-    <details id="det-how">
-      <summary>How it decides</summary>
-      <div class="body prose">
-        <p>Every offer gets three checks. All three pass: <b>Take it</b>. Close on one: <b>Borderline</b>. Otherwise: <b>Decline</b>.</p>
-        <ul>
-          <li><b>Net per hour ≥ your goal.</b> Payout minus car cost, divided by the real time: the offer's minutes, plus red-flag minutes, plus the drive back. This is the check that matters most, because it is what you actually earn.</li>
-          <li><b>Per mile ≥ your minimum.</b> Payout divided by all miles, including the drive back. Dashers on Reddit use $1/mi as a bare floor and $1.50–$2/mi as the usual target.</li>
-          <li><b>Payout ≥ your minimum pay.</b> Short orders can look great per mile but still cost a full pickup and drop-off. Many dashers skip anything under $6–7.</li>
-        </ul>
-        <p><b>Borderline</b> means net per hour is at least 85% of your goal and only one check failed. Take those when it's slow or the drop-off leaves you somewhere busy.</p>
-        <p>The line under the verdict shows the lowest payout that would pass every check, so you can judge offers that are just under.</p>
-      </div>
-    </details>
-  </section>
 
-  <section class="card">
-    <details id="det-tips">
-      <summary>What experienced dashers say</summary>
-      <div class="body prose">
-        <ul>
-          <li><b>Your car costs more than gas.</b> Gas is about 10–15¢/mi in a 25–30 MPG car. Wear and the car's lost value add another 10–20¢. A $5, 5-mile order nets far less than $5.</li>
-          <li><b>Time beats distance.</b> A long-wait restaurant ruins a good per-mile offer. Learn which spots are always ready and which never are.</li>
-          <li><b>Count the trip back.</b> A drop-off in a quiet suburb means unpaid miles before the next ping.</li>
-          <li><b>Declining is normal.</b> Base pay runs about $2–10 per offer, and tips make up most of good offers. Low offers are usually low tips, and they don't improve if you take them.</li>
-          <li><b>Acceptance rate only matters for Top Dasher</b> (which needs 70%). If you don't need early scheduling, you can decline freely.</li>
-          <li><b>Stacked orders</b> going the same way are often the best offers. Judge the combined payout, miles and time.</li>
-          <li><b>Set aside taxes.</b> No taxes are withheld. Log every mile (the app or a tracker); at 72.5¢/mi the deduction usually wipes out much of the tax.</li>
-        </ul>
-        <p class="note">Rules of thumb come from dasher forums and driver guides; your market may differ. Pay rules and the IRS rate change yearly.</p>
-      </div>
-    </details>
-  </section>
 </div>
 
 <script>
 (function () {
-  const IRS_RATE = 0.725, SE = 0.153 * 0.9235;
-  const KEYS = ["gas", "mpg", "wear", "goal", "minpm", "minpay", "speed", "itax"];
-  const DEFAULTS = {};
+  const CAR_KEYS = ["gas", "mpg", "wear"];
+  const RULE_KEYS = ["goal", "minpm", "minpay", "speed"];
+  const CARS = {
+    tiguan: { name: "2021 VW Tiguan SE", gas: "3.50", mpg: "23", wear: "18",
+      note: "Regular gas. 23 MPG is the Tiguan's EPA city rating with front-wheel drive (use 21 for 4Motion AWD). 18¢/mi wear fits a compact SUV: tires, brakes, oil and lost value." },
+    rc350: { name: "2025 Lexus RC 350", gas: "4.25", mpg: "20", wear: "25",
+      note: "Premium (91) gas is required, so gas is set about 75¢ above regular. 20 MPG is the EPA city rating for RWD (use 19 for AWD). 25¢/mi wear: performance tires, luxury service costs, and a newer car loses more value per mile." },
+  };
+  const STORE = "dash-check-v3";
   const $ = (id) => document.getElementById(id);
   const num = (id) => { const v = parseFloat($(id).value); return isFinite(v) ? v : 0; };
   const money = (v) => (v < 0 ? "−$" : "$") + Math.abs(v).toFixed(2);
   const money0 = (v) => (v < 0 ? "−$" : "$") + Math.abs(v).toFixed(v >= 100 ? 0 : 2);
 
-  KEYS.forEach((k) => { DEFAULTS[k] = $(k).value; });
+  const RULE_DEFAULTS = {};
+  RULE_KEYS.forEach((k) => { RULE_DEFAULTS[k] = $(k).value; });
+  const fresh = () => ({
+    car: "tiguan",
+    cars: Object.fromEntries(Object.entries(CARS).map(([id, c]) => [id, { gas: c.gas, mpg: c.mpg, wear: c.wear }])),
+    rules: { ...RULE_DEFAULTS },
+  });
+  let state = fresh();
   try {
-    const saved = JSON.parse(localStorage.getItem("dash-settings-tiguan") || "{}");
-    KEYS.forEach((k) => { if (saved[k] != null) $(k).value = saved[k]; });
+    const saved = JSON.parse(localStorage.getItem(STORE) || "null");
+    if (saved && saved.cars) {
+      state.car = CARS[saved.car] ? saved.car : "tiguan";
+      for (const id in CARS) Object.assign(state.cars[id], saved.cars[id] || {});
+      Object.assign(state.rules, saved.rules || {});
+    }
   } catch (e) {}
 
-  function save() {
-    try {
-      const s = {}; KEYS.forEach((k) => { s[k] = $(k).value; });
-      localStorage.setItem("dash-settings-tiguan", JSON.stringify(s));
-    } catch (e) {}
+  function save() { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) {} }
+
+  function showCar() {
+    const c = state.cars[state.car];
+    CAR_KEYS.forEach((k) => { $(k).value = c[k]; });
+    RULE_KEYS.forEach((k) => { $(k).value = state.rules[k]; });
+    document.querySelectorAll("#cars .chip").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.car === state.car)));
+    $("car-name").textContent = CARS[state.car].name;
+    $("car-note").textContent = CARS[state.car].note;
   }
 
   function flagMinutes() {
@@ -284,7 +259,8 @@ details .body { margin-top: 10px; display: grid; gap: 10px; }
   function calc() {
     const pay = num("pay"), miles = num("miles"), mins = Math.max(num("mins"), 1);
     const ret = num("ret"), speed = Math.max(num("speed"), 5);
-    const cpm = num("gas") / Math.max(num("mpg"), 1) + num("wear") / 100;
+    const gasCpm = num("gas") / Math.max(num("mpg"), 1);
+    const cpm = gasCpm + num("wear") / 100;
     const totalMiles = miles + ret;
     const totalMin = mins + flagMinutes() + (ret / speed) * 60;
     const hours = totalMin / 60;
@@ -292,9 +268,6 @@ details .body { margin-top: 10px; display: grid; gap: 10px; }
     const net = pay - car;
     const netHr = net / hours;
     const perMile = totalMiles > 0 ? pay / totalMiles : Infinity;
-    const taxable = Math.max(pay - IRS_RATE * totalMiles, 0);
-    const tax = taxable * SE + taxable * (num("itax") / 100);
-    const after = net - tax;
 
     const goal = num("goal"), minpm = num("minpm"), minpay = num("minpay");
     const checks = [
@@ -307,12 +280,11 @@ details .body { margin-top: 10px; display: grid; gap: 10px; }
     if (fails === 0) { cls = "go"; word = "TAKE IT"; }
     else if (fails === 1 && netHr >= goal * 0.85) { cls = "maybe"; word = "BORDERLINE"; }
     else { cls = "no"; word = "DECLINE"; }
-
     const needed = Math.max(goal * hours + car, minpm * totalMiles, minpay);
 
     $("verdict").className = "verdict " + cls;
     $("vword").textContent = word;
-    $("vline").textContent = `${Math.round(totalMin)} min and ${totalMiles.toFixed(1)} mi in total, including the drive back.`;
+    $("vline").textContent = `${Math.round(totalMin)} min and ${totalMiles.toFixed(1)} mi in total, including the drive back. Car cost ${money(car)} in the ${CARS[state.car].name.replace(/^\d+ /, "")}.`;
     $("s-pm").textContent = isFinite(perMile) ? money(perMile) : "—";
     $("s-hr").textContent = money(netHr);
     $("s-net").textContent = money(net);
@@ -321,24 +293,22 @@ details .body { margin-top: 10px; display: grid; gap: 10px; }
     $("counter").innerHTML = pay >= needed
       ? `Passes everything down to <b>${money(needed)}</b>.`
       : `Would pass at <b>${money(needed)}</b> or more (${money(needed - pay)} short).`;
-
-    $("b-pay").textContent = money(pay);
-    $("b-mi").textContent = totalMiles.toFixed(1);
-    $("b-car").textContent = "−" + money(car);
-    $("b-net").textContent = money(net);
-    $("b-tax").textContent = "−" + money(tax);
-    $("b-after").textContent = money(after);
-    $("b-time").textContent = Math.round(totalMin) + " min";
-    $("b-gross").textContent = money(pay / hours);
-    $("b-ahr").textContent = money(after / hours);
-    $("cpm").textContent = `Your car costs about ${(cpm * 100).toFixed(1)}¢ per mile (gas ${(num("gas") / Math.max(num("mpg"), 1) * 100).toFixed(1)}¢ + wear ${num("wear").toFixed(0)}¢).`;
+    $("cpm").textContent = `This car costs about ${(cpm * 100).toFixed(1)}¢ per mile (gas ${(gasCpm * 100).toFixed(1)}¢ + wear ${num("wear").toFixed(0)}¢).`;
   }
 
-  document.querySelectorAll("input").forEach((el) => el.addEventListener("input", () => { if (KEYS.includes(el.id)) save(); calc(); }));
+  document.querySelectorAll("input").forEach((el) => el.addEventListener("input", () => {
+    if (CAR_KEYS.includes(el.id)) { state.cars[state.car][el.id] = el.value; save(); }
+    if (RULE_KEYS.includes(el.id)) { state.rules[el.id] = el.value; save(); }
+    calc();
+  }));
+  document.querySelectorAll("#cars .chip").forEach((b) => b.addEventListener("click", () => {
+    state.car = b.dataset.car; save(); showCar(); calc();
+  }));
   document.querySelectorAll("#flags .chip").forEach((c) => c.addEventListener("click", () => {
     c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") === "true" ? "false" : "true"); calc();
   }));
-  $("reset").addEventListener("click", () => { KEYS.forEach((k) => { $(k).value = DEFAULTS[k]; }); save(); calc(); });
+  $("reset").addEventListener("click", () => { const car = state.car; state = fresh(); state.car = car; save(); showCar(); calc(); });
+  showCar();
   calc();
 })();
 </script>
