@@ -43,7 +43,7 @@
     "contract": "No \u00b7 Over 9.5",
     "buy": "no"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1087
   },
   "401910067:KXNBATOTAL-26NOV30NOPSAC-205:yes": {
@@ -88,7 +88,7 @@
     "contract": "Yes \u00b7 Over 204.5",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -2042
   },
   "401921735:KXNCAAMBTOTAL-26NOV30MONTASU-120:yes": {
@@ -133,7 +133,7 @@
     "contract": "Yes \u00b7 Over 119.5",
     "buy": "yes"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1684
   },
   "401910067:KXNBATOTAL-26NOV30NOPSAC-255:no": {
@@ -178,7 +178,7 @@
     "contract": "No \u00b7 Over 254.5",
     "buy": "no"
    },
-   "result": null,
+   "result": "W",
    "close_odds": -1087
   }
  },
@@ -196,7 +196,8 @@
    "ev": -0.0082,
    "tier": "lock",
    "name": "lock_2",
-   "result": null
+   "result": "W",
+   "missed": []
   }
  ],
  "straights": [],

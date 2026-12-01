@@ -1,10 +1,10 @@
 {
  "nfl": {
-  "margin_k": 1.015,
+  "margin_k": 1.011,
   "total_k": 0.593,
-  "margin_sd": 12.39,
+  "margin_sd": 12.43,
   "total_sd": 13.78,
-  "n": 313,
+  "n": 314,
   "updated": "2026-12-01"
  },
  "cfb": {
@@ -16,11 +16,11 @@
   "updated": "2026-12-01"
  },
  "nba": {
-  "margin_k": 1.021,
-  "total_k": 0.879,
-  "margin_sd": 15.07,
-  "total_sd": 19.01,
-  "n": 798,
+  "margin_k": 1.016,
+  "total_k": 0.877,
+  "margin_sd": 15.05,
+  "total_sd": 18.99,
+  "n": 805,
   "updated": "2026-12-01"
  },
  "wnba": {
@@ -40,11 +40,11 @@
   "updated": "2026-12-01"
  },
  "nhl": {
-  "margin_k": 0.85,
+  "margin_k": 0.86,
   "total_k": 0.3,
   "margin_sd": 2.54,
-  "total_sd": 2.31,
-  "n": 820,
+  "total_sd": 2.32,
+  "n": 825,
   "updated": "2026-12-01"
  },
  "soccer_eng.1": {
@@ -257,10 +257,10 @@
  },
  "ncaab": {
   "margin_k": 0.7,
-  "total_k": 0.82,
-  "margin_sd": 15.66,
-  "total_sd": 18.08,
-  "n": 676,
+  "total_k": 0.819,
+  "margin_sd": 15.7,
+  "total_sd": 18.07,
+  "n": 677,
   "updated": "2026-12-01"
  }
 }

@@ -26,28 +26,13 @@
    "TOTAL": "Brasileiro Total"
   },
   "BUNDESLIGA": {
-   "1H": "Bundesliga First Half Winner",
-   "1HBTTS": "1st Half BTTS",
-   "1HSCORE": "1st Half Correct Score",
-   "1HSPREAD": "1st Half Spread",
-   "1HTOTAL": "1st Half Total",
    "BTTS": "Bundesliga BTTS",
-   "FTTS": "First Team to Score",
    "GAME": "Bundesliga Game",
-   "SCORE": "Correct Score",
    "SPREAD": "Bundesliga Spread",
-   "TEAMTOTAL": "Team Total",
    "TOTAL": "Bundesliga Total"
   },
   "BUNDESLIGA2": {
-   "BTTS": "BTTS",
-   "GAME": "Bundesliga 2 Game",
-   "H": "2nd Half Winner",
-   "HBTTS": "2nd Half BTTS",
-   "HSPREAD": "2nd Half Spread",
-   "HTOTAL": "2nd Half Total",
-   "SPREAD": "Spread",
-   "TOTAL": "Point Total"
+   "GAME": "Bundesliga 2 Game"
   },
   "CONCACAFNL": {
    "1H": "1st Half Winner",
@@ -68,16 +53,13 @@
    "TOTAL": "Point Total"
   },
   "EFLCHAMPIONSHIP": {
+   "GAME": "EFL Championship Game"
+  },
+  "EFLL1": {
    "1H": "1st Half Winner",
    "1HBTTS": "1st Half BTTS",
    "1HSPREAD": "1st Half Spread",
    "1HTOTAL": "1st Half Total",
-   "BTTS": "BTTS",
-   "GAME": "EFL Championship Game",
-   "SPREAD": "EFL Championship Spread",
-   "TOTAL": "EFL Championship Total"
-  },
-  "EFLL1": {
    "BTTS": "BTTS",
    "GAME": "EFL League One Game",
    "SPREAD": "Spread",
@@ -93,29 +75,18 @@
    "2HBTTS": "2nd Half BTTS",
    "2HSPREAD": "2nd Half Spread",
    "2HTOTAL": "2nd Half Total",
-   "AST": "EPL Assists",
    "BTTS": "EPL Both Teams to Score",
    "CORNERS": "EPL Corners",
-   "FIRSTGOAL": "EPL 1st Goalscorer",
    "FTTS": "First Team to Score",
    "GAME": "English Premier League Game",
-   "GOAL": "EPL Goalscorer",
    "SCORE": "Correct Score",
-   "SOA": "EPL Score or Assist",
    "SPREAD": "English Premier League Spread",
    "TCORNERS": "EPL Team Corners",
    "TEAMTOTAL": "Team Total",
    "TOTAL": "English Premier League Total Goals"
   },
   "EREDIVISIE": {
-   "1H": "1st Half Winner",
-   "1HBTTS": "1st Half BTTS",
-   "1HSPREAD": "1st Half Spread",
-   "1HTOTAL": "1st Half Total",
-   "BTTS": "BTTS",
-   "GAME": "Eredivisie Game",
-   "SPREAD": "Eredivisie Spread",
-   "TOTAL": "Eredivisie Total"
+   "GAME": "Eredivisie Game"
   },
   "INTLFRIENDLY": {
    "1H": "1st Half Winner",
@@ -163,7 +134,6 @@
    "2HBTTS": "2nd Half BTTS",
    "2HSPREAD": "2nd Half Spread",
    "2HTOTAL": "2nd Half Total",
-   "ADVANCE": "Liga MX Advance",
    "BTTS": "Liga MX BTTS",
    "FTTS": "First Team to Score",
    "GAME": "Liga MX Game",
@@ -173,39 +143,17 @@
    "TOTAL": "Liga MX Total"
   },
   "LIGAPORTUGAL": {
-   "1H": "1st Half Winner",
-   "1HBTTS": "1st Half BTTS",
-   "1HSPREAD": "1st Half Spread",
-   "1HTOTAL": "1st Half Total",
    "2GAME": "Liga Portugal 2 Game",
-   "BTTS": "BTTS",
-   "GAME": "Liga Portugal Game",
-   "SPREAD": "Spread",
-   "TOTAL": "Point Total"
+   "GAME": "Liga Portugal Game"
   },
   "LIGUE1": {
-   "1H": "Ligue 1 First Half Winner",
-   "1HBTTS": "1st Half BTTS",
-   "1HSCORE": "1st Half Correct Score",
-   "1HSPREAD": "1st Half Spread",
-   "1HTOTAL": "1st Half Total",
-   "2H": "2nd Half Winner",
-   "2HBTTS": "2nd Half BTTS",
-   "2HSPREAD": "2nd Half Spread",
-   "2HTOTAL": "2nd Half Total",
    "BTTS": "Ligue 1 BTTS",
-   "FTTS": "First Team to Score",
    "GAME": "Ligue 1 Game",
-   "SCORE": "Correct Score",
    "SPREAD": "Ligue 1 Spread",
-   "TEAMTOTAL": "Team Total",
    "TOTAL": "Ligue 1 Total"
   },
   "LIGUE2": {
-   "BTTS": "BTTS",
-   "GAME": "Ligue 2 Game",
-   "SPREAD": "Spread",
-   "TOTAL": "Point Total"
+   "GAME": "Ligue 2 Game"
   },
   "MLB": {
    "BGAME": "Mobile Legends Bang Bang Game",
@@ -235,10 +183,22 @@
    "WA": "Pro Baseball Walks"
   },
   "MLS": {
+   "1H": "1st Half Winner",
+   "1HBTTS": "1st Half BTTS",
+   "1HSCORE": "1st Half Correct Score",
+   "1HSPREAD": "1st Half Spread",
+   "1HTOTAL": "1st Half Total",
+   "2H": "2nd Half Winner",
+   "2HBTTS": "2nd Half BTTS",
+   "2HSPREAD": "2nd Half Spread",
+   "2HTOTAL": "2nd Half Total",
    "ADVANCE": "MLS To Advance",
    "BTTS": "MLS BTTS",
+   "FTTS": "First Team to Score",
    "GAME": "Major League Soccer Game",
+   "SCORE": "Correct Score",
    "SPREAD": "MLS Spread",
+   "TEAMTOTAL": "Team Total",
    "TOTAL": "MLS Total"
   },
   "NBA": {
@@ -300,38 +260,19 @@
   },
   "NCAAF": {
    "1H": "College Football 1st Half Winner",
+   "1HFT": "College Football 1st Half Fulltime Result",
    "1HSPREAD": "College Football 1st Half Spread",
    "1HTEAMTOTAL": "College Football 1st Half Team Total Points",
    "1HTOTAL": "College Football 1st Half Total",
-   "1Q": "College Football 1st Quarter Winner",
-   "1QSPREAD": "College Football 1st Quarter Spread",
-   "1QTOTAL": "College Football 1st Quarter Total",
-   "2H": "College Football 2nd Half Winner",
-   "2HSPREAD": "College Football 2nd Half Spread",
-   "2HTOTAL": "College Football 2nd Half Total",
-   "2Q": "College Football 2nd Quarter Winner",
-   "2QSPREAD": "College Football 2nd Quarter Spread",
-   "2QTOTAL": "College Football 2nd Quarter Total",
-   "3Q": "College Football 3rd Quarter Winner",
-   "3QSPREAD": "College Football 3rd Quarter Spread",
-   "3QTOTAL": "College Football 3rd Quarter Total",
-   "4Q": "College Football 4th Quarter Winner",
-   "4QSPREAD": "College Football 4th Quarter Spread",
-   "4QTOTAL": "College Football 4th Quarter Total",
    "CFPPOLL": "College Football CFP Poll",
-   "DSTTD": "College Football Defense Special Teams Touchdown",
    "FIRSTTDTEAM": "College Football First Team to Score a Touchdown",
    "GAME": "College Football Game",
    "OT": "College Football Overtime",
    "SPREAD": "College Football Spread",
    "STADIUM": "College Football Stadiums",
-   "TEAMRECTD": "College Football Team Receiving Touchdowns",
-   "TEAMRECYDS": "College Football Team Receiving Yards",
-   "TEAMRSHYDS": "College Football Team Rushing Yards",
    "TEAMTOTAL": "College Football Team Total Points",
    "TOPCFPPOLL": "College Football CFP Poll",
-   "TOTAL": "College Football Total Points",
-   "WINMARGIN": "College Football Winning Margin"
+   "TOTAL": "College Football Total Points"
   },
   "NCAAMB": {
    "1H": "Men's College Basketball 1st Half Winner",
@@ -343,9 +284,12 @@
    "KENPOMRANK": "Men's College Basketball KenPom Ratings",
    "KENPOMTOP": "Men's College Basketball KenPom Top Ratings",
    "OT": "Men's College Basketball Overtime",
+   "RACE": "Men's College Basketball Race to Points",
    "SPREAD": "Men's College Basketball Spread",
+   "TEAMTOTAL": "Men's College Basketball Team Total",
    "TOPAPRANK": "Men's College Basketball AP Poll Top Rank",
-   "TOTAL": "Men's College Basketball Total Points"
+   "TOTAL": "Men's College Basketball Total Points",
+   "WINMARGIN": "Men's College Basketball Winning Margin"
   },
   "NFL": {
    "1H": "Pro Football 1st Half Winner",
@@ -373,6 +317,7 @@
    "4QSPREAD": "Pro Football 4th Quarter Spread",
    "4QTOTAL": "Pro Football 4th Quarter Total",
    "BOTH": "Pro Football Both Teams to Score Points",
+   "BUCKAIKMANSB": "Buck and Aikman",
    "DELAY": "NFL Weather Delay",
    "DSTTD": "Pro Football D/ST Touchdown",
    "EQBTTS": "Pro Football Both Teams to Score in Every Quarter",
@@ -390,7 +335,6 @@
    "LADDERRSHYDS": "Rushing Yards Ladder",
    "LONGREC": "Longest Reception",
    "LONGRSH": "Longest Rush",
-   "MOSTRECYDS": "Pro Football Most Receiving Yards",
    "MOSTRSHYDS": "Pro Football Most Rushing Yards",
    "OT": "Pro Football Overtime",
    "PASSATT": "Pro Football Passing Attempts",
@@ -400,8 +344,8 @@
    "PASSTDS": "Pro Football player Passing Touchdowns",
    "PASSTDSPROT": "Passing Touchdowns Protected",
    "PASSYDS": "Pro Football Passing Yards",
-   "PASSYDSPRECISE": "Pass Yards Precise",
    "PASSYDSPROT": "Passing Yards Protected",
+   "RACE": "Pro Football Race to Points",
    "REC": "Pro Football Player Receptions",
    "RECPROT": "Receptions Protected",
    "RECYDS": "Pro Football Receiving Yards",
@@ -450,56 +394,28 @@
    "TOTAL": "NHL Total Goals"
   },
   "SAUDIPL": {
-   "1H": "1st Half Winner",
-   "1HBTTS": "1st Half BTTS",
-   "1HSPREAD": "1st Half Spread",
-   "1HTOTAL": "1st Half Total",
    "BTTS": "BTTS",
    "GAME": "Saudi Pro League Game",
    "SPREAD": "Saudi Pro League Game",
    "TOTAL": "Saudi Pro League Total"
   },
   "SCOTTISHPREM": {
-   "1H": "1st Half Winner",
-   "1HBTTS": "1st Half BTTS",
-   "1HSPREAD": "1st Half Spread",
-   "1HTOTAL": "1st Half Total",
    "BTTS": "BTTS",
    "GAME": "Scottish Premiership Game",
    "SPREAD": "Spread",
    "TOTAL": "Point Total"
   },
   "SERIEA": {
-   "1H": "Serie A First Half Winner",
-   "1HBTTS": "1st Half BTTS",
-   "1HSCORE": "1st Half Correct Score",
-   "1HSPREAD": "1st Half Spread",
-   "1HTOTAL": "1st Half Total",
-   "2H": "2nd Half Winner",
-   "2HBTTS": "2nd Half BTTS",
-   "2HSPREAD": "2nd Half Spread",
-   "2HTOTAL": "2nd Half Total",
    "BTTS": "Serie A BTTS",
-   "FIRSTGOAL": "First Goal",
-   "FTTS": "First Team to Score",
    "GAME": "Serie A Game",
-   "GOAL": "Goalscorer",
-   "SCORE": "Correct Score",
    "SPREAD": "Serie A Spread",
-   "TEAMTOTAL": "Team Total",
    "TOTAL": "Serie A Total"
   },
   "SERIEB": {
-   "BTTS": "BTTS",
-   "GAME": "Serie B Game",
-   "SPREAD": "Spread",
-   "TOTAL": "Point Total"
+   "GAME": "Serie B Game"
   },
   "SUPERLIG": {
-   "BTTS": "BTTS",
-   "GAME": "Turkish Super Lig Game",
-   "SPREAD": "Spread",
-   "TOTAL": "Point Total"
+   "GAME": "Turkish Super Lig Game"
   },
   "UCL": {
    "1H": "Champions League First Hal Winner",
@@ -590,5 +506,5 @@
    "TOTAL": "Women's Pro Basketball Total"
   }
  },
- "updated": "2026-11-29T11:41:00.342317+00:00"
+ "updated": "2026-12-01T17:59:07.809510+00:00"
 }

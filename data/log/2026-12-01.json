@@ -1,0 +1,1067 @@
+{
+ "date": "2026-12-01",
+ "locked_at": "2026-12-01T12:53-05:00",
+ "legs": {
+  "401920762:KXNCAAMBGAME-26DEC01BELWKU-WKU:yes": {
+   "id": "401920762:KXNCAAMBGAME-26DEC01BELWKU-WKU:yes",
+   "sport": "ncaab",
+   "game_id": "401920762",
+   "short": "BEL @ WKU",
+   "game": "Belmont Bruins at Western Kentucky Hilltoppers",
+   "start": "2026-12-02T00:30Z",
+   "market": "ml",
+   "side": "home",
+   "selection": "WKU to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -340,
+   "p": 0.7796,
+   "p_model": 0.7811,
+   "p_market": 0.76,
+   "p_breakeven": 0.7728,
+   "edge": 0.0068,
+   "ev": 0.0088,
+   "grade": "B",
+   "modeled": true,
+   "reasons": [
+    "WKU ranks #91 in offense and #68 in defense of 380 (schedule-adjusted, recent games weighted more)",
+    "Last 8: 5-3, scoring 80.62 and allowing 72.88 pts/game (season: 80.62 / 72.88)",
+    "At home: 82.25 scored / 58.75 allowed per game",
+    "Record 5-3 (home 3-0)",
+    "Price moved -325 \u2192 -355 since opening, money moving toward WKU"
+   ],
+   "home": {
+    "name": "Western Kentucky Hilltoppers",
+    "abbr": "WKU"
+   },
+   "away": {
+    "name": "Belmont Bruins",
+    "abbr": "BEL"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxncaambgame/men-s-college-basketball-game/kxncaambgame-26dec01belwku",
+    "price": 76,
+    "ticker": "KXNCAAMBGAME-26DEC01BELWKU-WKU",
+    "contract": "Yes \u00b7 Western Kentucky",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -340
+  },
+  "401910071:KXNBAGAME-26DEC01NYKCHI-NYK:yes": {
+   "id": "401910071:KXNBAGAME-26DEC01NYKCHI-NYK:yes",
+   "sport": "nba",
+   "game_id": "401910071",
+   "short": "NY @ CHI",
+   "game": "New York Knicks at Chicago Bulls",
+   "start": "2026-12-02T01:00Z",
+   "market": "ml",
+   "side": "away",
+   "selection": "NY to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -306,
+   "p": 0.7479,
+   "p_model": 0.7393,
+   "p_market": 0.7327,
+   "p_breakeven": 0.7535,
+   "edge": -0.0056,
+   "ev": -0.0074,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "NY ranks #23 in offense and #1 in defense of 32 (schedule-adjusted, recent games weighted more)",
+    "Last 10: 6-4, scoring 108.0 and allowing 107.4 pts/game (season: 109.3 / 104.85)",
+    "On the road: 108.38 scored / 105.5 allowed per game",
+    "Record 12-8 (road 5-3)",
+    "Injuries: Andre Drummond (C, Out)",
+    "Price moved -335 \u2192 -324 since opening, money moving away from NY"
+   ],
+   "home": {
+    "name": "Chicago Bulls",
+    "abbr": "CHI"
+   },
+   "away": {
+    "name": "New York Knicks",
+    "abbr": "NY"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnbagame/nba-game/kxnbagame-26dec01nykchi",
+    "price": 74,
+    "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK",
+    "contract": "Yes \u00b7 New York",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -306
+  },
+  "401892832:KXNHLGAME-26DEC01SJNJ-NJ:yes": {
+   "id": "401892832:KXNHLGAME-26DEC01SJNJ-NJ:yes",
+   "sport": "nhl",
+   "game_id": "401892832",
+   "short": "SJ @ NJ",
+   "game": "San Jose Sharks at New Jersey Devils",
+   "start": "2026-12-02T00:30Z",
+   "market": "ml",
+   "side": "home",
+   "selection": "NJ to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -276,
+   "p": 0.7182,
+   "p_model": 0.6814,
+   "p_market": 0.7129,
+   "p_breakeven": 0.7341,
+   "edge": -0.0159,
+   "ev": -0.0217,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "NJ ranks #3 in offense and #15 in defense of 32 (schedule-adjusted, recent games weighted more)",
+    "Last 10: 7-3, scoring 3.9 and allowing 3.0 goals/game (season: 3.74 / 3.0). Current streak: W4",
+    "At home: 3.67 scored / 2.4 allowed per game",
+    "Record 19-8-0 (home 12-3-0)",
+    "Injuries: Brenden Dillon (D, Suspension)",
+    "Price moved -265 \u2192 -285 since opening, money moving toward NJ"
+   ],
+   "home": {
+    "name": "New Jersey Devils",
+    "abbr": "NJ"
+   },
+   "away": {
+    "name": "San Jose Sharks",
+    "abbr": "SJ"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnhlgame/nhl-game/kxnhlgame-26dec01sjnj",
+    "price": 72,
+    "ticker": "KXNHLGAME-26DEC01SJNJ-NJ",
+    "contract": "Yes \u00b7 New Jersey",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -276
+  },
+  "401921873:KXNCAAMBGAME-26DEC01RUTGIND-IND:yes": {
+   "id": "401921873:KXNCAAMBGAME-26DEC01RUTGIND-IND:yes",
+   "sport": "ncaab",
+   "game_id": "401921873",
+   "short": "RUTG @ IU",
+   "game": "Rutgers Scarlet Knights at Indiana Hoosiers",
+   "start": "2026-12-02T01:00Z",
+   "market": "ml",
+   "side": "home",
+   "selection": "IU to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -660,
+   "p": 0.8559,
+   "p_model": 0.7947,
+   "p_market": 0.8515,
+   "p_breakeven": 0.8684,
+   "edge": -0.0125,
+   "ev": -0.0144,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "IU ranks #74 in offense and #144 in defense of 380 (schedule-adjusted, recent games weighted more)",
+    "Last 8: 8-0, scoring 87.75 and allowing 68.12 pts/game (season: 87.75 / 68.12). Current streak: W8",
+    "At home: 87.75 scored / 68.12 allowed per game",
+    "Record 8-0 (home 5-0)"
+   ],
+   "home": {
+    "name": "Indiana Hoosiers",
+    "abbr": "IU"
+   },
+   "away": {
+    "name": "Rutgers Scarlet Knights",
+    "abbr": "RUTG"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxncaambgame/men-s-college-basketball-game/kxncaambgame-26dec01rutgind",
+    "price": 86,
+    "ticker": "KXNCAAMBGAME-26DEC01RUTGIND-IND",
+    "contract": "Yes \u00b7 Indiana",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -660
+  },
+  "401892834:KXNHLTOTAL-26DEC01VANWSH-4:yes": {
+   "id": "401892834:KXNHLTOTAL-26DEC01VANWSH-4:yes",
+   "sport": "nhl",
+   "game_id": "401892834",
+   "short": "VAN @ WSH",
+   "game": "Vancouver Canucks at Washington Capitals",
+   "start": "2026-12-02T00:00Z",
+   "market": "total",
+   "side": "over",
+   "line": 3.5,
+   "selection": "Over 3.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -1428,
+   "p": 0.9312,
+   "p_model": 0.9018,
+   "p_market": 0.9208,
+   "p_breakeven": 0.9346,
+   "edge": -0.0034,
+   "ev": -0.0036,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "VAN: 2.76 scored / 4.41 allowed per game this season; last 10: 2.5 / 4.1",
+    "WSH: 3.54 scored / 3.75 allowed per game this season; last 10: 3.6 / 4.2"
+   ],
+   "home": {
+    "name": "Washington Capitals",
+    "abbr": "WSH"
+   },
+   "away": {
+    "name": "Vancouver Canucks",
+    "abbr": "VAN"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnhltotal/nhl-total-goals/kxnhltotal-26dec01vanwsh",
+    "price": 93,
+    "ticker": "KXNHLTOTAL-26DEC01VANWSH-4",
+    "contract": "Yes \u00b7 Over 3.5",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -1428
+  },
+  "401929177:KXNCAAMBGAME-26DEC01UTACSU-CSU:yes": {
+   "id": "401929177:KXNCAAMBGAME-26DEC01UTACSU-CSU:yes",
+   "sport": "ncaab",
+   "game_id": "401929177",
+   "short": "UTA @ CSU",
+   "game": "UT Arlington Mavericks at Colorado State Rams",
+   "start": "2026-12-02T02:00Z",
+   "market": "ml",
+   "side": "home",
+   "selection": "CSU to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -967,
+   "p": 0.893,
+   "p_model": 0.7621,
+   "p_market": 0.8911,
+   "p_breakeven": 0.9063,
+   "edge": -0.0133,
+   "ev": -0.0147,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "CSU ranks #249 in offense and #307 in defense of 380 (schedule-adjusted, recent games weighted more)",
+    "Last 8: 5-3, scoring 77.38 and allowing 75.5 pts/game (season: 77.38 / 75.5)",
+    "At home: 76.57 scored / 72.57 allowed per game",
+    "Record 5-3 (home 4-1)",
+    "Price moved -1200 \u2192 -1100 since opening, money moving away from CSU"
+   ],
+   "home": {
+    "name": "Colorado State Rams",
+    "abbr": "CSU"
+   },
+   "away": {
+    "name": "UT Arlington Mavericks",
+    "abbr": "UTA"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxncaambgame/men-s-college-basketball-game/kxncaambgame-26dec01utacsu",
+    "price": 90,
+    "ticker": "KXNCAAMBGAME-26DEC01UTACSU-CSU",
+    "contract": "Yes \u00b7 Colorado St.",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -967
+  },
+  "401892833:KXNHLTOTAL-26DEC01FLANYI-10:no": {
+   "id": "401892833:KXNHLTOTAL-26DEC01FLANYI-10:no",
+   "sport": "nhl",
+   "game_id": "401892833",
+   "short": "FLA @ NYI",
+   "game": "Florida Panthers at New York Islanders",
+   "start": "2026-12-02T00:00Z",
+   "market": "total",
+   "side": "under",
+   "line": 9.5,
+   "selection": "Under 9.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -2042,
+   "p": 0.9402,
+   "p_model": 0.8929,
+   "p_market": 0.9314,
+   "p_breakeven": 0.9533,
+   "edge": -0.0131,
+   "ev": -0.0137,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "FLA: 3.15 scored / 2.89 allowed per game this season; last 10: 3.0 / 2.7",
+    "NYI: 3.04 scored / 2.81 allowed per game this season; last 10: 3.2 / 2.4"
+   ],
+   "home": {
+    "name": "New York Islanders",
+    "abbr": "NYI"
+   },
+   "away": {
+    "name": "Florida Panthers",
+    "abbr": "FLA"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnhltotal/nhl-total-goals/kxnhltotal-26dec01flanyi",
+    "price": 95,
+    "ticker": "KXNHLTOTAL-26DEC01FLANYI-10",
+    "contract": "No \u00b7 Over 9.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -2042
+  },
+  "401879221:KXEPLTOTAL-26DEC01COVIPS-1:yes": {
+   "id": "401879221:KXEPLTOTAL-26DEC01COVIPS-1:yes",
+   "sport": "soccer_eng.1",
+   "game_id": "401879221",
+   "short": "IPS @ COV",
+   "game": "Ipswich Town at Coventry City",
+   "start": "2026-12-01T20:00Z",
+   "market": "total",
+   "side": "over",
+   "line": 0.5,
+   "selection": "Over 0.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -2042,
+   "p": 0.9501,
+   "p_model": 0.9345,
+   "p_market": 0.9406,
+   "p_breakeven": 0.9533,
+   "edge": -0.0032,
+   "ev": -0.0034,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "IPS: 1.42 scored / 2.0 allowed per game this season; last 10: 1.3 / 1.8",
+    "COV: 1.08 scored / 2.0 allowed per game this season; last 10: 1.3 / 2.0"
+   ],
+   "home": {
+    "name": "Coventry City",
+    "abbr": "COV"
+   },
+   "away": {
+    "name": "Ipswich Town",
+    "abbr": "IPS"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxepltotal/english-premier-league-total-goals/kxepltotal-26dec01covips",
+    "price": 95,
+    "ticker": "KXEPLTOTAL-26DEC01COVIPS-1",
+    "contract": "Yes \u00b7 Over 0.5",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -2042
+  },
+  "401880709:KXEFLL1TOTAL-26DEC01OXUSHW-1:yes": {
+   "id": "401880709:KXEFLL1TOTAL-26DEC01OXUSHW-1:yes",
+   "sport": "soccer_eng.3",
+   "game_id": "401880709",
+   "short": "SHW @ OXF",
+   "game": "Sheffield Wednesday at Oxford United",
+   "start": "2026-12-01T19:45Z",
+   "market": "total",
+   "side": "over",
+   "line": 0.5,
+   "selection": "Over 0.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -2042,
+   "p": 0.9495,
+   "p_model": 0.925,
+   "p_market": 0.9406,
+   "p_breakeven": 0.9533,
+   "edge": -0.0038,
+   "ev": -0.004,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "SHW: 1.65 scored / 1.12 allowed per game this season; last 10: 1.5 / 1.3",
+    "OXF: 1.87 scored / 1.07 allowed per game this season; last 10: 1.6 / 1.0"
+   ],
+   "home": {
+    "name": "Oxford United",
+    "abbr": "OXF"
+   },
+   "away": {
+    "name": "Sheffield Wednesday",
+    "abbr": "SHW"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxefll1total/point-total/kxefll1total-26dec01oxushw",
+    "price": 95,
+    "ticker": "KXEFLL1TOTAL-26DEC01OXUSHW-1",
+    "contract": "Yes \u00b7 Over 0.5",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -2042
+  },
+  "401921875:KXNCAAMBGAME-26DEC01OREUCLA-UCLA:yes": {
+   "id": "401921875:KXNCAAMBGAME-26DEC01OREUCLA-UCLA:yes",
+   "sport": "ncaab",
+   "game_id": "401921875",
+   "short": "ORE @ UCLA",
+   "game": "Oregon Ducks at UCLA Bruins",
+   "start": "2026-12-02T03:00Z",
+   "market": "ml",
+   "side": "home",
+   "selection": "UCLA to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -660,
+   "p": 0.8665,
+   "p_model": 0.8525,
+   "p_market": 0.8515,
+   "p_breakeven": 0.8684,
+   "edge": -0.0019,
+   "ev": -0.0022,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "UCLA ranks #82 in offense and #24 in defense of 380 (schedule-adjusted, recent games weighted more)",
+    "Last 8: 7-1, scoring 89.25 and allowing 63.5 pts/game (season: 89.25 / 63.5)",
+    "At home: 92.0 scored / 60.43 allowed per game",
+    "Record 7-1 (home 5-0)",
+    "Price moved -900 \u2192 -700 since opening, money moving away from UCLA"
+   ],
+   "home": {
+    "name": "UCLA Bruins",
+    "abbr": "UCLA"
+   },
+   "away": {
+    "name": "Oregon Ducks",
+    "abbr": "ORE"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxncaambgame/men-s-college-basketball-game/kxncaambgame-26dec01oreucla",
+    "price": 86,
+    "ticker": "KXNCAAMBGAME-26DEC01OREUCLA-UCLA",
+    "contract": "Yes \u00b7 UCLA",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -660
+  },
+  "401917553:KXNCAAMBSPREAD-26DEC01NORFSEA-SEA4:yes": {
+   "id": "401917553:KXNCAAMBSPREAD-26DEC01NORFSEA-SEA4:yes",
+   "sport": "ncaab",
+   "game_id": "401917553",
+   "short": "NORF @ SEA",
+   "game": "Norfolk State Spartans at Seattle U Redhawks",
+   "start": "2026-12-02T03:00Z",
+   "market": "spread",
+   "side": "home",
+   "line": -3.5,
+   "selection": "SEA by 3.5+",
+   "group": "Game lines",
+   "market_name": "Spread",
+   "odds": -2042,
+   "p": 0.9349,
+   "p_model": 0.8007,
+   "p_market": 0.9314,
+   "p_breakeven": 0.9533,
+   "edge": -0.0184,
+   "ev": -0.0193,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "SEA ranks #227 in offense and #151 in defense of 380 (schedule-adjusted, recent games weighted more)",
+    "Last 8: 5-3, scoring 77.12 and allowing 69.25 pts/game (season: 77.12 / 69.25)",
+    "At home: 76.83 scored / 71.0 allowed per game",
+    "Record 5-3 (home 2-2)"
+   ],
+   "home": {
+    "name": "Seattle U Redhawks",
+    "abbr": "SEA"
+   },
+   "away": {
+    "name": "Norfolk State Spartans",
+    "abbr": "NORF"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxncaambspread/men-s-college-basketball-spread/kxncaambspread-26dec01norfsea",
+    "price": 95,
+    "ticker": "KXNCAAMBSPREAD-26DEC01NORFSEA-SEA4",
+    "contract": "Yes \u00b7 Seattle wins by over 3.5 points",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -2042
+  },
+  "401880714:KXEFLL1TOTAL-26DEC01CAMLEI-6:no": {
+   "id": "401880714:KXEFLL1TOTAL-26DEC01CAMLEI-6:no",
+   "sport": "soccer_eng.3",
+   "game_id": "401880714",
+   "short": "LEI @ CAM",
+   "game": "Leicester City at Cambridge United",
+   "start": "2026-12-01T19:45Z",
+   "market": "total",
+   "side": "under",
+   "line": 5.5,
+   "selection": "Under 5.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -1428,
+   "p": 0.9336,
+   "p_model": 0.9358,
+   "p_market": 0.9208,
+   "p_breakeven": 0.9346,
+   "edge": -0.001,
+   "ev": -0.0011,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "LEI: 1.56 scored / 1.25 allowed per game this season; last 10: 1.7 / 1.0",
+    "CAM: 1.44 scored / 1.56 allowed per game this season; last 10: 1.2 / 1.6"
+   ],
+   "home": {
+    "name": "Cambridge United",
+    "abbr": "CAM"
+   },
+   "away": {
+    "name": "Leicester City",
+    "abbr": "LEI"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxefll1total/point-total/kxefll1total-26dec01camlei",
+    "price": 93,
+    "ticker": "KXEFLL1TOTAL-26DEC01CAMLEI-6",
+    "contract": "No \u00b7 Over 5.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -1428
+  },
+  "401880709:KXEFLL1TOTAL-26DEC01OXUSHW-6:no": {
+   "id": "401880709:KXEFLL1TOTAL-26DEC01OXUSHW-6:no",
+   "sport": "soccer_eng.3",
+   "game_id": "401880709",
+   "short": "SHW @ OXF",
+   "game": "Sheffield Wednesday at Oxford United",
+   "start": "2026-12-01T19:45Z",
+   "market": "total",
+   "side": "under",
+   "line": 5.5,
+   "selection": "Under 5.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -1428,
+   "p": 0.9336,
+   "p_model": 0.9351,
+   "p_market": 0.9208,
+   "p_breakeven": 0.9346,
+   "edge": -0.001,
+   "ev": -0.0011,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "SHW: 1.65 scored / 1.12 allowed per game this season; last 10: 1.5 / 1.3",
+    "OXF: 1.87 scored / 1.07 allowed per game this season; last 10: 1.6 / 1.0"
+   ],
+   "home": {
+    "name": "Oxford United",
+    "abbr": "OXF"
+   },
+   "away": {
+    "name": "Sheffield Wednesday",
+    "abbr": "SHW"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxefll1total/point-total/kxefll1total-26dec01oxushw",
+    "price": 93,
+    "ticker": "KXEFLL1TOTAL-26DEC01OXUSHW-6",
+    "contract": "No \u00b7 Over 5.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -1428
+  },
+  "401892831:KXNHLTOTAL-26DEC01CGYDET-10:no": {
+   "id": "401892831:KXNHLTOTAL-26DEC01CGYDET-10:no",
+   "sport": "nhl",
+   "game_id": "401892831",
+   "short": "CGY @ DET",
+   "game": "Calgary Flames at Detroit Red Wings",
+   "start": "2026-12-02T00:00Z",
+   "market": "total",
+   "side": "under",
+   "line": 9.5,
+   "selection": "Under 9.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -2042,
+   "p": 0.9405,
+   "p_model": 0.9014,
+   "p_market": 0.9314,
+   "p_breakeven": 0.9533,
+   "edge": -0.0128,
+   "ev": -0.0134,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "CGY: 2.5 scored / 3.39 allowed per game this season; last 10: 2.4 / 3.2",
+    "DET: 2.65 scored / 2.88 allowed per game this season; last 10: 2.1 / 2.5"
+   ],
+   "home": {
+    "name": "Detroit Red Wings",
+    "abbr": "DET"
+   },
+   "away": {
+    "name": "Calgary Flames",
+    "abbr": "CGY"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnhltotal/nhl-total-goals/kxnhltotal-26dec01cgydet",
+    "price": 95,
+    "ticker": "KXNHLTOTAL-26DEC01CGYDET-10",
+    "contract": "No \u00b7 Over 9.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -2042
+  },
+  "401920383:KXNCAAMBTOTAL-26DEC01MISSVT-124:yes": {
+   "id": "401920383:KXNCAAMBTOTAL-26DEC01MISSVT-124:yes",
+   "sport": "ncaab",
+   "game_id": "401920383",
+   "short": "MISS @ VT",
+   "game": "Ole Miss Rebels at Virginia Tech Hokies",
+   "start": "2026-12-02T02:00Z",
+   "market": "total",
+   "side": "over",
+   "line": 123.5,
+   "selection": "Over 123.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -1428,
+   "p": 0.9258,
+   "p_model": 0.9332,
+   "p_market": 0.9118,
+   "p_breakeven": 0.9346,
+   "edge": -0.0088,
+   "ev": -0.0094,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "MISS: 83.71 scored / 59.86 allowed per game this season; last 7: 83.71 / 59.86",
+    "VT: 85.12 scored / 72.0 allowed per game this season; last 8: 85.12 / 72.0",
+    "Line moved from +151.5 to +145.5 since opening (total)",
+    "\u26a0 The line has moved against this side since opening (a sharp-money signal), so the model defers more to the market"
+   ],
+   "home": {
+    "name": "Virginia Tech Hokies",
+    "abbr": "VT"
+   },
+   "away": {
+    "name": "Ole Miss Rebels",
+    "abbr": "MISS"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxncaambtotal/men-s-college-basketball-total-points/kxncaambtotal-26dec01missvt",
+    "price": 93,
+    "ticker": "KXNCAAMBTOTAL-26DEC01MISSVT-124",
+    "contract": "Yes \u00b7 Over 123.5",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -1428
+  },
+  "401910073:KXNBAGAME-26DEC01LACPHX-PHX:yes": {
+   "id": "401910073:KXNBAGAME-26DEC01LACPHX-PHX:yes",
+   "sport": "nba",
+   "game_id": "401910073",
+   "short": "LAC @ PHX",
+   "game": "LA Clippers at Phoenix Suns",
+   "start": "2026-12-02T02:00Z",
+   "market": "ml",
+   "side": "home",
+   "selection": "PHX to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -251,
+   "p": 0.6983,
+   "p_model": 0.6649,
+   "p_market": 0.6931,
+   "p_breakeven": 0.7147,
+   "edge": -0.0164,
+   "ev": -0.0229,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "PHX ranks #16 in offense and #17 in defense of 32 (schedule-adjusted, recent games weighted more)",
+    "Last 10: 6-4, scoring 115.4 and allowing 111.0 pts/game (season: 113.11 / 114.79). Current streak: L3",
+    "At home: 115.1 scored / 115.6 allowed per game",
+    "Record 9-10 (home 5-5)",
+    "Injuries: Mark Williams (C, Out)",
+    "Price moved -219 \u2192 -249 since opening, money moving toward PHX"
+   ],
+   "home": {
+    "name": "Phoenix Suns",
+    "abbr": "PHX"
+   },
+   "away": {
+    "name": "LA Clippers",
+    "abbr": "LAC"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnbagame/nba-game/kxnbagame-26dec01lacphx",
+    "price": 70,
+    "ticker": "KXNBAGAME-26DEC01LACPHX-PHX",
+    "contract": "Yes \u00b7 Phoenix",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -251
+  },
+  "401880710:KXEFLL1TOTAL-26DEC01NOCWIM-6:no": {
+   "id": "401880710:KXEFLL1TOTAL-26DEC01NOCWIM-6:no",
+   "sport": "soccer_eng.3",
+   "game_id": "401880710",
+   "short": "WIM @ NCO",
+   "game": "AFC Wimbledon at Notts County",
+   "start": "2026-12-01T19:45Z",
+   "market": "total",
+   "side": "under",
+   "line": 5.5,
+   "selection": "Under 5.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -2580,
+   "p": 0.96,
+   "p_model": 0.9586,
+   "p_market": 0.9505,
+   "p_breakeven": 0.9627,
+   "edge": -0.0027,
+   "ev": -0.0028,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "WIM: 0.81 scored / 1.56 allowed per game this season; last 10: 0.8 / 1.8",
+    "NCO: 0.93 scored / 1.07 allowed per game this season; last 10: 0.7 / 1.0"
+   ],
+   "home": {
+    "name": "Notts County",
+    "abbr": "NCO"
+   },
+   "away": {
+    "name": "AFC Wimbledon",
+    "abbr": "WIM"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxefll1total/point-total/kxefll1total-26dec01nocwim",
+    "price": 96,
+    "ticker": "KXEFLL1TOTAL-26DEC01NOCWIM-6",
+    "contract": "No \u00b7 Over 5.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -2580
+  },
+  "401920978:KXNCAAMBGAME-26DEC01AAMUCHAT-CHAT:yes": {
+   "id": "401920978:KXNCAAMBGAME-26DEC01AAMUCHAT-CHAT:yes",
+   "sport": "ncaab",
+   "game_id": "401920978",
+   "short": "AAMU @ UTC",
+   "game": "Alabama A&M Bulldogs at Chattanooga Mocs",
+   "start": "2026-12-02T00:00Z",
+   "market": "ml",
+   "side": "home",
+   "selection": "UTC to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -719,
+   "p": 0.8702,
+   "p_model": 0.8338,
+   "p_market": 0.8614,
+   "p_breakeven": 0.8779,
+   "edge": -0.0077,
+   "ev": -0.0088,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "UTC ranks #98 in offense and #181 in defense of 380 (schedule-adjusted, recent games weighted more)",
+    "Last 8: 5-3, scoring 81.38 and allowing 74.75 pts/game (season: 81.38 / 74.75)",
+    "At home: 80.25 scored / 67.0 allowed per game",
+    "Record 5-3 (home 3-1)",
+    "Price moved -800 \u2192 -850 since opening, money moving toward UTC"
+   ],
+   "home": {
+    "name": "Chattanooga Mocs",
+    "abbr": "UTC"
+   },
+   "away": {
+    "name": "Alabama A&M Bulldogs",
+    "abbr": "AAMU"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxncaambgame/men-s-college-basketball-game/kxncaambgame-26dec01aamuchat",
+    "price": 87,
+    "ticker": "KXNCAAMBGAME-26DEC01AAMUCHAT-CHAT",
+    "contract": "Yes \u00b7 Chattanooga",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -719
+  },
+  "401880715:KXEFLL1TOTAL-26DEC01BURAWIG-6:no": {
+   "id": "401880715:KXEFLL1TOTAL-26DEC01BURAWIG-6:no",
+   "sport": "soccer_eng.3",
+   "game_id": "401880715",
+   "short": "WGA @ BRT",
+   "game": "Wigan Athletic at Burton Albion",
+   "start": "2026-12-01T19:45Z",
+   "market": "total",
+   "side": "under",
+   "line": 5.5,
+   "selection": "Under 5.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -2042,
+   "p": 0.9513,
+   "p_model": 0.9505,
+   "p_market": 0.9406,
+   "p_breakeven": 0.9533,
+   "edge": -0.002,
+   "ev": -0.0021,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "WGA: 0.94 scored / 1.47 allowed per game this season; last 10: 1.1 / 1.3",
+    "BRT: 1.41 scored / 1.71 allowed per game this season; last 10: 1.2 / 1.7"
+   ],
+   "home": {
+    "name": "Burton Albion",
+    "abbr": "BRT"
+   },
+   "away": {
+    "name": "Wigan Athletic",
+    "abbr": "WGA"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxefll1total/point-total/kxefll1total-26dec01burawig",
+    "price": 95,
+    "ticker": "KXEFLL1TOTAL-26DEC01BURAWIG-6",
+    "contract": "No \u00b7 Over 5.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -2042
+  },
+  "401880710:KXEFLL1TOTAL-26DEC01NOCWIM-4:no": {
+   "id": "401880710:KXEFLL1TOTAL-26DEC01NOCWIM-4:no",
+   "sport": "soccer_eng.3",
+   "game_id": "401880710",
+   "short": "WIM @ NCO",
+   "game": "AFC Wimbledon at Notts County",
+   "start": "2026-12-01T19:45Z",
+   "market": "total",
+   "side": "under",
+   "line": 3.5,
+   "selection": "Under 3.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -306,
+   "p": 0.7491,
+   "p_model": 0.7649,
+   "p_market": 0.7327,
+   "p_breakeven": 0.7535,
+   "edge": -0.0044,
+   "ev": -0.0058,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "WIM: 0.81 scored / 1.56 allowed per game this season; last 10: 0.8 / 1.8",
+    "NCO: 0.93 scored / 1.07 allowed per game this season; last 10: 0.7 / 1.0"
+   ],
+   "home": {
+    "name": "Notts County",
+    "abbr": "NCO"
+   },
+   "away": {
+    "name": "AFC Wimbledon",
+    "abbr": "WIM"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxefll1total/point-total/kxefll1total-26dec01nocwim",
+    "price": 74,
+    "ticker": "KXEFLL1TOTAL-26DEC01NOCWIM-4",
+    "contract": "No \u00b7 Over 3.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -306
+  },
+  "401879221:KXEPLTOTAL-26DEC01COVIPS-6:no": {
+   "id": "401879221:KXEPLTOTAL-26DEC01COVIPS-6:no",
+   "sport": "soccer_eng.1",
+   "game_id": "401879221",
+   "short": "IPS @ COV",
+   "game": "Ipswich Town at Coventry City",
+   "start": "2026-12-01T20:00Z",
+   "market": "total",
+   "side": "under",
+   "line": 5.5,
+   "selection": "Under 5.5",
+   "group": "Game lines",
+   "market_name": "Total",
+   "odds": -1428,
+   "p": 0.9325,
+   "p_model": 0.9205,
+   "p_market": 0.9208,
+   "p_breakeven": 0.9346,
+   "edge": -0.0021,
+   "ev": -0.0022,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "IPS: 1.42 scored / 2.0 allowed per game this season; last 10: 1.3 / 1.8",
+    "COV: 1.08 scored / 2.0 allowed per game this season; last 10: 1.3 / 2.0"
+   ],
+   "home": {
+    "name": "Coventry City",
+    "abbr": "COV"
+   },
+   "away": {
+    "name": "Ipswich Town",
+    "abbr": "IPS"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxepltotal/english-premier-league-total-goals/kxepltotal-26dec01covips",
+    "price": 93,
+    "ticker": "KXEPLTOTAL-26DEC01COVIPS-6",
+    "contract": "No \u00b7 Over 5.5",
+    "buy": "no"
+   },
+   "result": null,
+   "close_odds": -1428
+  },
+  "401892838:KXNHLGAME-26DEC01MINANA-MIN:yes": {
+   "id": "401892838:KXNHLGAME-26DEC01MINANA-MIN:yes",
+   "sport": "nhl",
+   "game_id": "401892838",
+   "short": "MIN @ ANA",
+   "game": "Minnesota Wild at Anaheim Ducks",
+   "start": "2026-12-02T03:00Z",
+   "market": "ml",
+   "side": "away",
+   "selection": "MIN to win",
+   "group": "Game lines",
+   "market_name": "Winner",
+   "odds": -168,
+   "p": 0.6134,
+   "p_model": 0.6134,
+   "p_market": 0.604,
+   "p_breakeven": 0.6267,
+   "edge": -0.0133,
+   "ev": -0.0212,
+   "grade": "C",
+   "modeled": true,
+   "reasons": [
+    "MIN ranks #7 in offense and #2 in defense of 32 (schedule-adjusted, recent games weighted more)",
+    "Last 10: 6-4, scoring 4.0 and allowing 2.6 goals/game (season: 3.55 / 2.38). Current streak: L3",
+    "On the road: 3.42 scored / 2.16 allowed per game",
+    "Record 18-5-6 (road 12-4-3)",
+    "Injuries: Danila Yurov (RW, Out), Olli Maatta (D, Injured Reserve), Quinn Hughes (D, Injured Reserve)",
+    "Price moved -155 \u2192 -162 since opening, money moving toward MIN"
+   ],
+   "home": {
+    "name": "Anaheim Ducks",
+    "abbr": "ANA"
+   },
+   "away": {
+    "name": "Minnesota Wild",
+    "abbr": "MIN"
+   },
+   "kalshi": {
+    "url": "https://kalshi.com/markets/kxnhlgame/nhl-game/kxnhlgame-26dec01minana",
+    "price": 61,
+    "ticker": "KXNHLGAME-26DEC01MINANA-MIN",
+    "contract": "Yes \u00b7 Minnesota",
+    "buy": "yes"
+   },
+   "result": null,
+   "close_odds": -168
+  }
+ },
+ "parlays": [
+  {
+   "legs": [
+    "401880714:KXEFLL1TOTAL-26DEC01CAMLEI-6:no",
+    "401879221:KXEPLTOTAL-26DEC01COVIPS-6:no"
+   ],
+   "n": 2,
+   "mode": "safest",
+   "p": 0.8706,
+   "decimal": 1.145,
+   "american": -690,
+   "ev": -0.0032,
+   "tier": "lock",
+   "name": "lock_2",
+   "result": null
+  },
+  {
+   "legs": [
+    "401880709:KXEFLL1TOTAL-26DEC01OXUSHW-6:no",
+    "401892834:KXNHLTOTAL-26DEC01VANWSH-4:yes",
+    "401920383:KXNCAAMBTOTAL-26DEC01MISSVT-124:yes"
+   ],
+   "n": 3,
+   "mode": "safest",
+   "p": 0.8049,
+   "decimal": 1.225,
+   "american": -444,
+   "ev": -0.0139,
+   "tier": "lock",
+   "name": "lock_3",
+   "result": null
+  },
+  {
+   "legs": [
+    "401920762:KXNCAAMBGAME-26DEC01BELWKU-WKU:yes",
+    "401880710:KXEFLL1TOTAL-26DEC01NOCWIM-4:no"
+   ],
+   "n": 2,
+   "mode": "safest",
+   "p": 0.584,
+   "decimal": 1.717,
+   "american": -139,
+   "ev": 0.0027,
+   "tier": "best",
+   "name": "best_2",
+   "result": null
+  }
+ ],
+ "straights": [],
+ "straights_best": [
+  "401917553:KXNCAAMBSPREAD-26DEC01NORFSEA-SEA4:yes",
+  "401929177:KXNCAAMBGAME-26DEC01UTACSU-CSU:yes",
+  "401910071:KXNBAGAME-26DEC01NYKCHI-NYK:yes",
+  "401892832:KXNHLGAME-26DEC01SJNJ-NJ:yes",
+  "401910073:KXNBAGAME-26DEC01LACPHX-PHX:yes",
+  "401892838:KXNHLGAME-26DEC01MINANA-MIN:yes",
+  "401880710:KXEFLL1TOTAL-26DEC01NOCWIM-6:no"
+ ],
+ "locks": [
+  "401920978:KXNCAAMBGAME-26DEC01AAMUCHAT-CHAT:yes",
+  "401921875:KXNCAAMBGAME-26DEC01OREUCLA-UCLA:yes",
+  "401921873:KXNCAAMBGAME-26DEC01RUTGIND-IND:yes",
+  "401880715:KXEFLL1TOTAL-26DEC01BURAWIG-6:no",
+  "401879221:KXEPLTOTAL-26DEC01COVIPS-1:yes",
+  "401880709:KXEFLL1TOTAL-26DEC01OXUSHW-1:yes",
+  "401892831:KXNHLTOTAL-26DEC01CGYDET-10:no",
+  "401892833:KXNHLTOTAL-26DEC01FLANYI-10:no"
+ ]
+}
