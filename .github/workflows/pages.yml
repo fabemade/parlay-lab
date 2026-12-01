@@ -1,0 +1,60 @@
+name: Publish website only
+
+# Manual only. Republishes the website without refreshing picks: the paused Parlay Lab
+# board is copied from the live site exactly as it is, and the Dash Offer Check
+# calculator is added at /dash/.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: parlay-lab
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Keep the current Parlay Lab board
+        run: |
+          mkdir -p site/data/games
+          curl -fsS https://fabemade.github.io/parlay-lab/data/picks.json -o site/data/picks.json
+          python3 - <<'PY'
+          import json, urllib.request
+          board = json.load(open("site/data/picks.json"))
+          for g in board.get("games", []):
+              if g.get("n_other"):
+                  url = f"https://fabemade.github.io/parlay-lab/data/games/{g['id']}.json"
+                  try:
+                      urllib.request.urlretrieve(url, f"site/data/games/{g['id']}.json")
+                  except Exception as e:
+                      print("could not copy", url, e)
+          PY
+
+      - name: Add the calculator at /dash/
+        run: mkdir -p site/dash && cp dash-calc/index.html site/dash/index.html
+
+      - name: Keep old /site/ links working
+        run: |
+          mkdir -p site/site
+          printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../"><script>location.replace("../"+location.search+location.hash)</script>' > site/site/index.html
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

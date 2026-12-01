@@ -51,6 +51,9 @@ jobs:
 
       # The board (site/data) is published straight to the website, not committed, so the
       # repo doesn't grow by ~11 MB every half hour. Old links to /site/ keep working.
+      - name: Add the calculator at /dash/
+        run: mkdir -p site/dash && cp dash-calc/index.html site/dash/index.html
+
       - name: Keep old /site/ links working
         run: |
           mkdir -p site/site
